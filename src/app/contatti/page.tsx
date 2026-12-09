@@ -8,26 +8,26 @@ export const metadata = { title: "Contatti — RetroStation 00's" };
 export default function ContattiPage() {
   return (
     <>
-      <section className="relative py-16 px-4 text-center overflow-hidden">
+      <section className="relative py-10 sm:py-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 to-retro-dark" />
         <div className="relative z-10">
-          <h1 className="font-logo text-4xl md:text-5xl tracking-wider pl-[0.05em] mb-4">
+          <h1 className="font-logo text-3xl sm:text-4xl md:text-5xl tracking-wider pl-[0.05em] mb-4">
             <span className="text-neon-blue">CONTATTI</span>
           </h1>
-          <p className="text-text-medium text-lg max-w-xl mx-auto">
+          <p className="text-text-medium text-base sm:text-lg max-w-xl mx-auto">
             Vuoi venderci un articolo o hai una domanda? Il modo più veloce è scriverci su Instagram.
           </p>
         </div>
       </section>
 
-      <section className="py-12 px-4">
-        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="bg-retro-card rounded-2xl border border-retro-border p-8 neon-box flex flex-col">
-            <span className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600 text-white mb-4">
-              <InstagramIcon className="w-6 h-6" />
+      <section className="py-8 sm:py-12 px-4">
+        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6">
+          <div className="bg-retro-card rounded-2xl border border-retro-border p-5 sm:p-8 neon-box flex flex-col">
+            <span className="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600 text-white mb-4">
+              <InstagramIcon className="w-5 h-5 sm:w-6 sm:h-6" />
             </span>
-            <h2 className="font-heading font-semibold text-xl text-text-dark tracking-wider mb-2">VUOI VENDERCI QUALCOSA?</h2>
-            <p className="text-text-medium leading-relaxed mb-6 flex-1">
+            <h2 className="font-heading font-semibold text-lg sm:text-xl text-text-dark tracking-wider mb-2">VUOI VENDERCI QUALCOSA?</h2>
+            <p className="text-text-medium leading-relaxed mb-4 sm:mb-6 flex-1">
               Mandaci un DM su Instagram a{" "}
               <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
                 {LINKS.instagramHandle}
@@ -37,12 +37,12 @@ export default function ContattiPage() {
             <SellToUsButton />
           </div>
 
-          <div className="bg-retro-card rounded-2xl border border-retro-border p-8 flex flex-col">
-            <span className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-neon-blue to-neon-purple text-white mb-4">
-              <MailIcon className="w-6 h-6" />
+          <div className="bg-retro-card rounded-2xl border border-retro-border p-5 sm:p-8 flex flex-col">
+            <span className="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-neon-blue to-neon-purple text-white mb-4">
+              <MailIcon className="w-5 h-5 sm:w-6 sm:h-6" />
             </span>
-            <h2 className="font-heading font-semibold text-xl text-text-dark tracking-wider mb-4">RECAPITI</h2>
-            <dl className="space-y-4 text-text-medium">
+            <h2 className="font-heading font-semibold text-lg sm:text-xl text-text-dark tracking-wider mb-3 sm:mb-4">RECAPITI</h2>
+            <dl className="space-y-3 sm:space-y-4 text-text-medium">
               <div>
                 <dt className="font-semibold text-text-dark">Instagram</dt>
                 <dd>
@@ -72,7 +72,7 @@ export default function ContattiPage() {
         </div>
       </section>
 
-      <section className="py-12 px-4 bg-retro-darker">
+      <section className="py-8 sm:py-12 px-4 bg-retro-darker">
         <div className="max-w-6xl mx-auto">
           <h2 className="font-logo text-2xl md:text-3xl text-center mb-8 tracking-wider pl-[0.05em]">
             <span className="text-neon-blue">DOVE</span>{" "}

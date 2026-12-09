@@ -115,13 +115,13 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
             <a
               href="#dove-trovarci"
-              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-6 py-3 text-sm sm:px-8 sm:text-lg font-heading font-semibold tracking-wider hover:opacity-90 transition-opacity"
+              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-5 py-2.5 text-sm sm:px-8 sm:py-3 sm:text-lg font-heading font-semibold tracking-wider hover:opacity-90 transition-opacity"
             >
               COMPRA DA NOI
             </a>
             <a
               href="#vendi-a-noi"
-              className="group inline-flex items-center gap-2 rounded-lg border border-neon-purple/60 text-neon-purple px-6 py-3 text-sm sm:px-8 sm:text-lg font-heading font-semibold tracking-wider hover:bg-neon-purple/10 hover:border-neon-purple transition-colors"
+              className="group inline-flex items-center gap-2 rounded-lg border border-neon-purple/60 text-neon-purple px-5 py-2.5 text-sm sm:px-8 sm:py-3 sm:text-lg font-heading font-semibold tracking-wider hover:bg-neon-purple/10 hover:border-neon-purple transition-colors"
             >
               VENDI I TUOI GIOCHI
               <ArrowIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
@@ -131,21 +131,21 @@ export default function HomePage() {
       </section>
 
       {/* Cosa facciamo */}
-      <section className="pt-8 pb-16 px-4">
+      <section className="pt-8 pb-12 sm:pb-16 px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider pl-[0.05em]">
             <span className="text-neon-blue">COSA</span>{" "}
             <span className="text-neon-purple">FACCIAMO</span>
           </h2>
-          <p className="text-text-medium text-center max-w-2xl mx-auto mb-10 text-lg">
+          <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
             Diamo nuova vita alle console che ci hanno fatto crescere. Compriamo e vendiamo console, giochi e accessori retro.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-            <div className="bg-retro-card rounded-2xl border border-retro-border p-8 neon-box">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6 mb-10 sm:mb-12">
+            <div className="bg-retro-card rounded-2xl border border-retro-border p-5 sm:p-8 neon-box">
               <p className="font-heading font-semibold text-xs tracking-wider text-neon-blue mb-2">VENDIAMO</p>
-              <h3 className="font-heading font-semibold text-xl md:text-2xl text-text-dark tracking-wider mb-3">Cerchi una console retro?</h3>
-              <p className="text-text-medium leading-relaxed mb-6">
+              <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Cerchi una console retro?</h3>
+              <p className="text-text-medium leading-relaxed mb-4 sm:mb-6">
                 Console, controller, giochi e accessori testati e funzionanti. Li mettiamo in vendita su
                 Vinted ed eBay: lì trovi sempre i pezzi disponibili e puoi acquistare in sicurezza.
               </p>
@@ -153,10 +153,10 @@ export default function HomePage() {
                 DOVE TROVARCI <ArrowIcon />
               </a>
             </div>
-            <div className="bg-retro-card rounded-2xl border border-retro-border p-8 neon-box">
+            <div className="bg-retro-card rounded-2xl border border-retro-border p-5 sm:p-8 neon-box">
               <p className="font-heading font-semibold text-xs tracking-wider text-neon-purple mb-2">COMPRIAMO</p>
-              <h3 className="font-heading font-semibold text-xl md:text-2xl text-text-dark tracking-wider mb-3">Hai una console in un cassetto?</h3>
-              <p className="text-text-medium leading-relaxed mb-6">
+              <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Hai una console in un cassetto?</h3>
+              <p className="text-text-medium leading-relaxed mb-4 sm:mb-6">
                 Compriamo console, giochi, controller e accessori retro. Scrivici su Instagram a{" "}
                 <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
                   {LINKS.instagramHandle}
@@ -170,17 +170,17 @@ export default function HomePage() {
           </div>
 
           <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-5">TRATTIAMO</h3>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-md sm:max-w-none mx-auto">
+          <div className="grid grid-cols-4 gap-2 sm:gap-3">
             {categories.map((name) => (
               <div
                 key={name}
-                className="retro-card group relative block bg-retro-card rounded-xl overflow-hidden border border-retro-border aspect-[5/4] sm:aspect-square"
+                className="retro-card group relative block bg-retro-card rounded-xl overflow-hidden border border-retro-border aspect-square"
               >
-                <div className="absolute inset-0 p-4 sm:p-5 text-neon-blue/30 group-hover:text-neon-blue/50 transition-colors duration-300">
+                <div className="absolute inset-0 p-3 pb-6 sm:p-5 text-neon-blue/30 group-hover:text-neon-blue/50 transition-colors duration-300">
                   <CategoryIcon name={name} />
                 </div>
                 <div className="absolute inset-0 flex items-end justify-center pb-2 sm:pb-3">
-                  <p className="font-heading font-semibold text-[10px] md:text-xs text-text-medium text-center bg-retro-dark/80 backdrop-blur-sm rounded-lg py-1 px-2 group-hover:text-neon-blue transition-colors duration-300 tracking-wider">
+                  <p className="font-heading font-semibold text-[9px] sm:text-[10px] md:text-xs text-text-medium text-center bg-retro-dark/80 backdrop-blur-sm rounded-lg py-0.5 px-1 sm:py-1 sm:px-2 whitespace-nowrap group-hover:text-neon-blue transition-colors duration-300 tracking-wider">
                     {name}
                   </p>
                 </div>
@@ -191,13 +191,13 @@ export default function HomePage() {
       </section>
 
       {/* Dove trovarci */}
-      <section id="dove-trovarci" className="py-16 px-4 bg-retro-darker scroll-mt-20">
+      <section id="dove-trovarci" className="py-12 sm:py-16 px-4 bg-retro-darker scroll-mt-20">
         <div className="max-w-6xl mx-auto">
           <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider pl-[0.05em]">
             <span className="text-neon-blue">DOVE</span>{" "}
             <span className="text-neon-purple">TROVARCI</span>
           </h2>
-          <p className="text-text-medium text-center max-w-2xl mx-auto mb-10 text-lg">
+          <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
             Non vendiamo direttamente da questo sito: tutti i nostri articoli sono in vendita sulle piattaforme qui sotto.
           </p>
           <PlatformLinks />
@@ -205,23 +205,23 @@ export default function HomePage() {
       </section>
 
       {/* Vendi a noi */}
-      <section id="vendi-a-noi" className="py-16 px-4 scroll-mt-20">
+      <section id="vendi-a-noi" className="py-12 sm:py-16 px-4 scroll-mt-20">
         <div className="max-w-5xl mx-auto">
           <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider pl-[0.05em]">
             <span className="text-neon-blue">VUOI</span>{" "}
             <span className="text-neon-purple">VENDERCI QUALCOSA?</span>
           </h2>
-          <p className="text-text-medium text-center max-w-2xl mx-auto mb-10 text-lg">
+          <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
             Compriamo console, giochi, controller e accessori retro. Il modo più veloce per proporceli è un messaggio su Instagram.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-5 mb-8 sm:mb-10">
             {sellSteps.map((step) => (
-              <div key={step.n} className="bg-retro-card rounded-2xl border border-retro-border p-6">
-                <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-br from-neon-blue to-neon-purple font-heading font-semibold text-white mb-4">
+              <div key={step.n} className="bg-retro-card rounded-2xl border border-retro-border p-4 sm:p-6">
+                <span className="inline-flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 text-sm sm:text-base rounded-full bg-gradient-to-br from-neon-blue to-neon-purple font-heading font-semibold text-white mb-3 sm:mb-4">
                   {step.n}
                 </span>
-                <h3 className="font-heading font-semibold text-lg text-text-dark tracking-wider mb-2">{step.title}</h3>
+                <h3 className="font-heading font-semibold text-base sm:text-lg text-text-dark tracking-wider mb-1 sm:mb-2">{step.title}</h3>
                 <p className="text-text-medium leading-relaxed">{step.text}</p>
               </div>
             ))}
