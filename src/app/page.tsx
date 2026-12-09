@@ -89,7 +89,7 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden py-24 px-4 text-center retro-scanlines">
+      <section className="relative overflow-hidden pt-20 pb-12 md:pt-24 md:pb-14 px-4 text-center retro-scanlines">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 via-retro-dark to-retro-dark" />
         <div className="absolute inset-0 pixel-grid" />
         <div className="relative z-10 max-w-4xl mx-auto">
@@ -131,7 +131,7 @@ export default function HomePage() {
       </section>
 
       {/* Cosa facciamo */}
-      <section className="py-16 px-4">
+      <section className="pt-8 pb-16 px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider">
             <span className="text-neon-blue">COSA</span>{" "}
