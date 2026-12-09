@@ -10,25 +10,6 @@ export function InstagramIcon({ className = "w-5 h-5" }: IconProps) {
   );
 }
 
-export function TagIcon({ className = "w-5 h-5" }: IconProps) {
-  return (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
-      <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
-      <line x1="7" y1="7" x2="7.01" y2="7" />
-    </svg>
-  );
-}
-
-export function BagIcon({ className = "w-5 h-5" }: IconProps) {
-  return (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
-      <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
-      <line x1="3" y1="6" x2="21" y2="6" />
-      <path d="M16 10a4 4 0 0 1-8 0" />
-    </svg>
-  );
-}
-
 export function ArrowIcon({ className = "w-4 h-4" }: IconProps) {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
@@ -43,6 +24,53 @@ export function MailIcon({ className = "w-5 h-5" }: IconProps) {
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
       <rect x="2" y="4" width="20" height="16" rx="2" />
       <path d="m22 7-10 6L2 7" />
+    </svg>
+  );
+}
+
+// Loghi dei marchi (tracciati da Simple Icons, CC0). I marchi appartengono ai rispettivi titolari.
+const VINTED_PATH = "M19.316 0c-.258 0-.571.217-1.415.953-.3.108-.627.027-1.008.613-2.15 3.09-3.825 14.648-5.255 17.984-.286-1.444-.885-10.837-1.116-13.41-.028-.477.027-1.076.027-1.43 0-2.368-.516-3.567-2.886-3.567-1.198 0-2.382.436-3.008 1.226-.299.408-.409.708-.409 1.443 0 4.915 1.171 12.973 2.478 18.228C7.132 23.688 8.603 24 9.99 24c.654 0 1.307-.081 2.233-.544 3.212-1.567 4.07-5.84 4.9-9.993.15-.749.899-4.37 1.253-6.275.476-2.6 1.02-5.54 1.347-6.617C19.833.245 19.63 0 19.317 0z";
+const EBAY_PATH = "M6.056 12.132v-4.92h1.2v3.026c.59-.703 1.402-.906 2.202-.906 1.34 0 2.828.904 2.828 2.855 0 .233-.015.457-.06.668.24-.953 1.274-1.305 2.896-1.344.51-.018 1.095-.018 1.56-.018v-.135c0-.885-.556-1.244-1.53-1.244-.72 0-1.245.3-1.305.81h-1.275c.136-1.29 1.5-1.62 2.686-1.62 1.064 0 1.995.27 2.415 1.02l-.436-.84h1.41l2.055 4.125 2.055-4.126H24l-3.72 7.305h-1.346l1.07-2.04-2.33-4.38c.13.255.2.555.2.93v2.46c0 .346.01.69.04 1.005H16.8a6.543 6.543 0 01-.046-.765c-.603.734-1.32.96-2.32.96-1.48 0-2.272-.78-2.272-1.695 0-.15.015-.284.037-.405-.3 1.246-1.36 2.086-2.767 2.086-.87 0-1.694-.315-2.2-.93 0 .24-.015.494-.04.734h-1.18c.02-.39.04-.855.04-1.245v-1.05h-4.83c.065 1.095.818 1.74 1.853 1.74.718 0 1.355-.3 1.568-.93h1.24c-.24 1.29-1.61 1.725-2.79 1.725C.95 15.009 0 13.822 0 12.232c0-1.754.982-2.91 3.116-2.91 1.688 0 2.93.886 2.94 2.806v.005zm9.137.183c-1.095.034-1.77.233-1.77.95 0 .465.36.97 1.305.97 1.26 0 1.935-.69 1.935-1.814v-.13c-.45 0-.99.006-1.484.022h.012zm-6.06 1.875c1.11 0 1.876-.806 1.876-2.02s-.768-2.02-1.893-2.02c-1.11 0-1.89.806-1.89 2.02s.765 2.02 1.875 2.02h.03zm-4.35-2.514c-.044-1.125-.854-1.546-1.725-1.546-.944 0-1.694.474-1.815 1.546z";
+
+export function VintedLogo({ className = "w-5 h-5" }: IconProps) {
+  return (
+    <svg role="img" aria-label="Vinted" viewBox="0 0 24 24" fill="currentColor" className={className}>
+      <path d={VINTED_PATH} />
+    </svg>
+  );
+}
+
+/** Logo eBay monocromatico (eredita il colore del testo). */
+export function EbayMonoLogo({ className = "w-5 h-5" }: IconProps) {
+  return (
+    <svg role="img" aria-label="eBay" viewBox="0 5 24 14" fill="currentColor" className={className}>
+      <path d={EBAY_PATH} />
+    </svg>
+  );
+}
+
+// Le quattro lettere del logo eBay nei colori ufficiali, ritagliate per fascia orizzontale.
+const EBAY_LETTERS = [
+  { color: "#E53238", x: 0, w: 6.0 },
+  { color: "#0064D2", x: 6.0, w: 6.1 },
+  { color: "#F5AF02", x: 12.1, w: 5.55 },
+  { color: "#86B817", x: 17.65, w: 6.35 },
+];
+
+/** Logo eBay a colori. */
+export function EbayLogo({ className = "h-8 w-auto", id = "ebay" }: IconProps & { id?: string }) {
+  return (
+    <svg role="img" aria-label="eBay" viewBox="0 7 24 9" className={className}>
+      <defs>
+        {EBAY_LETTERS.map((l, i) => (
+          <clipPath key={i} id={`${id}-clip-${i}`}>
+            <rect x={l.x} y="0" width={l.w} height="24" />
+          </clipPath>
+        ))}
+      </defs>
+      {EBAY_LETTERS.map((l, i) => (
+        <path key={i} d={EBAY_PATH} fill={l.color} clipPath={`url(#${id}-clip-${i})`} />
+      ))}
     </svg>
   );
 }

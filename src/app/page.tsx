@@ -234,7 +234,7 @@ export default function HomePage() {
           </div>
 
           <div className="text-center">
-            <SellToUsButton label="VENDI A NOI: SCRIVICI SU INSTAGRAM" />
+            <SellToUsButton label="SCRIVICI" />
             <p className="text-text-medium text-sm mt-3">
               Copiamo per te un messaggio già pronto da incollare nel DM.
             </p>

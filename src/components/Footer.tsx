@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { LINKS } from "@/lib/links";
-import { BagIcon, InstagramIcon, MailIcon, TagIcon } from "./icons";
+import { EbayMonoLogo, InstagramIcon, MailIcon, VintedLogo } from "./icons";
 
 const linkClass = "text-text-medium hover:text-neon-blue transition-colors";
 
@@ -34,12 +34,12 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <a href={LINKS.vinted} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${linkClass}`}>
-                  <TagIcon className="w-4 h-4" /> Vinted
+                  <VintedLogo className="w-4 h-4" /> Vinted
                 </a>
               </li>
               <li>
                 <a href={LINKS.ebay} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${linkClass}`}>
-                  <BagIcon className="w-4 h-4" /> eBay
+                  <EbayMonoLogo className="h-5 w-auto" />
                 </a>
               </li>
               <li>
