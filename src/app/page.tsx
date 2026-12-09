@@ -220,9 +220,9 @@ export default function HomePage() {
             <span className="text-neon-purple">VIDEOGIOCHI E CONSOLE IN BLOCCO</span>
           </h2>
           <p className="text-text-medium text-center max-w-3xl mx-auto mb-8 sm:mb-12 text-base sm:text-lg leading-relaxed">
-            Hai vecchi videogiochi e console a prendere polvere? Dagli nuova vita: tra i tuoi giochi potrebbe
-            nascondersi qualche gemma rara, e potresti ritrovarti con un bel gruzzoletto che non ti aspettavi.
-            RetroStation ritira lotti e collezioni, con un servizio rapido, diretto e senza lunghe attese.
+            Quanto valgono i giochi che hai in cantina? Potresti sorprenderti: in lotti e collezioni si
+            nascondono spesso pezzi rari. Mandaci le foto: li valutiamo, gli diamo nuova vita e tu ti porti a
+            casa un gruzzoletto.
           </p>
 
           <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-4 sm:mb-5">COSA RITIRIAMO</h3>
