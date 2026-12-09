@@ -206,7 +206,7 @@ export default function HomePage() {
             <span className="text-neon-purple">TROVARCI</span>
           </h2>
           <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
-            Non vendiamo direttamente da questo sito: tutti i nostri articoli sono in vendita sulle piattaforme qui sotto.
+            Tutti i nostri articoli sono in vendita sulle piattaforme qui sotto.
           </p>
           <PlatformLinks />
         </div>
