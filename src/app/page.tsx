@@ -100,7 +100,7 @@ export default function HomePage() {
           <p className="font-logo text-lg md:text-xl text-neon-blue/60 tracking-widest mb-4">
             00&apos;s
           </p>
-          <p className="font-logo text-xl md:text-3xl tracking-wider mb-6">
+          <p className="font-logo text-xl md:text-3xl tracking-wider mb-10">
             <span className="text-text-medium">RetroStation è </span>
             <Typewriter
               text={["nostalgia", "gaming", "passione"]}
@@ -111,9 +111,6 @@ export default function HomePage() {
               cursorClassName="ml-1 text-neon-blue"
               cursorChar="_"
             />
-          </p>
-          <p className="text-text-dark text-lg md:text-2xl mb-8 max-w-2xl mx-auto text-balance leading-relaxed font-semibold">
-            Compriamo e vendiamo console, giochi e accessori retro.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
             <a
@@ -141,7 +138,7 @@ export default function HomePage() {
             <span className="text-neon-purple">FACCIAMO</span>
           </h2>
           <p className="text-text-medium text-center max-w-2xl mx-auto mb-10 text-lg">
-            Diamo nuova vita alle console che ci hanno fatto crescere. Le compriamo, le controlliamo e le rimettiamo in circolo.
+            Diamo nuova vita alle console che ci hanno fatto crescere. Compriamo e vendiamo console, giochi e accessori retro.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
