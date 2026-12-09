@@ -9,7 +9,13 @@ import { Toaster } from "react-hot-toast";
 export const metadata: Metadata = {
   title: "RetroStation 00's — Ritiro e vendita videogiochi e console usati",
   description:
-    "RetroStation ritira e vende videogiochi, console e accessori usati, recenti e vecchi: PlayStation, Nintendo, Xbox e altro. Trovaci su Vinted, eBay e Instagram.",
+    "RetroStation compra e vende videogiochi, console e accessori, funzionanti e per ricambi: PS1, PS2, PS3, PS4, PS5, PSP, Nintendo DS, Wii, Game Boy, Switch, Xbox e altro. Ritiro in Brianza. Trovaci su Vinted, eBay e Instagram.",
+  keywords: [
+    "ritiro videogiochi usati", "vendita videogiochi usati", "ritiro console usate", "Brianza",
+    "PlayStation", "PS1", "PS2", "PS3", "PS4", "PS5", "PSP", "PS Vita",
+    "Nintendo DS", "3DS", "Wii", "Game Boy", "Nintendo Switch", "GameCube",
+    "Xbox", "Xbox 360", "Xbox One", "ricambi console",
+  ],
 };
 
 export default function RootLayout({
