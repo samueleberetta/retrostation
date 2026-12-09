@@ -20,10 +20,10 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-retro-dark/95 backdrop-blur-md border-b border-retro-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 sm:h-20">
-          <Link href="/" className="font-logo tracking-wider flex items-baseline gap-0.5 shrink-0">
+    <header className="sticky top-0 z-50 px-4 bg-retro-dark/95 backdrop-blur-md border-b border-retro-border">
+      <div className="max-w-6xl mx-auto">
+        <div className="flex lg:grid lg:grid-cols-[1fr_auto_1fr] items-center justify-between h-16 sm:h-20">
+          <Link href="/" className="font-logo tracking-wider flex items-baseline gap-0.5 shrink-0 justify-self-start">
             <span className="text-neon-blue text-base sm:text-xl md:text-2xl">RETRO</span>
             <span className="text-neon-purple text-base sm:text-xl md:text-2xl">STATION</span>
           </Link>
@@ -36,7 +36,7 @@ export default function Header() {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 justify-self-end -mr-2">
             <a
               href={LINKS.instagram}
               target="_blank"

@@ -93,14 +93,14 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 via-retro-dark to-retro-dark" />
         <div className="absolute inset-0 pixel-grid" />
         <div className="relative z-10 max-w-4xl mx-auto">
-          <h1 className="font-logo text-3xl sm:text-5xl md:text-7xl tracking-wider mb-2">
+          <h1 className="font-logo text-3xl sm:text-5xl md:text-7xl tracking-wider pl-[0.05em] mb-2">
             <span className="text-neon-blue neon-glow">RETRO</span>
             <span className="text-neon-purple">STATION</span>
           </h1>
-          <p className="font-logo text-lg md:text-xl text-neon-blue/60 tracking-widest mb-4">
+          <p className="font-logo text-lg md:text-xl text-neon-blue/60 tracking-widest pl-[0.1em] mb-4">
             00&apos;s
           </p>
-          <p className="font-logo text-xl md:text-3xl tracking-wider mb-10">
+          <p className="font-logo text-xl md:text-3xl tracking-wider pl-[0.05em] mb-10">
             <span className="text-text-medium">RetroStation è </span>
             <Typewriter
               text={["nostalgia", "gaming", "passione"]}
@@ -133,7 +133,7 @@ export default function HomePage() {
       {/* Cosa facciamo */}
       <section className="pt-8 pb-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider pl-[0.05em]">
             <span className="text-neon-blue">COSA</span>{" "}
             <span className="text-neon-purple">FACCIAMO</span>
           </h2>
@@ -193,7 +193,7 @@ export default function HomePage() {
       {/* Dove trovarci */}
       <section id="dove-trovarci" className="py-16 px-4 bg-retro-darker scroll-mt-20">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider pl-[0.05em]">
             <span className="text-neon-blue">DOVE</span>{" "}
             <span className="text-neon-purple">TROVARCI</span>
           </h2>
@@ -207,7 +207,7 @@ export default function HomePage() {
       {/* Vendi a noi */}
       <section id="vendi-a-noi" className="py-16 px-4 scroll-mt-20">
         <div className="max-w-5xl mx-auto">
-          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider pl-[0.05em]">
             <span className="text-neon-blue">VUOI</span>{" "}
             <span className="text-neon-purple">VENDERCI QUALCOSA?</span>
           </h2>

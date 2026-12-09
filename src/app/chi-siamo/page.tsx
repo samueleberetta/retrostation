@@ -8,7 +8,7 @@ export default function ChiSiamoPage() {
       <section className="relative py-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 to-retro-dark" />
         <div className="relative z-10">
-          <h1 className="font-logo text-4xl md:text-5xl tracking-wider mb-4">
+          <h1 className="font-logo text-4xl md:text-5xl tracking-wider pl-[0.05em] mb-4">
             <span className="text-neon-blue">CHI</span>{" "}
             <span className="text-neon-purple">SIAMO</span>
           </h1>

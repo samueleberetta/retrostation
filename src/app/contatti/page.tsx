@@ -11,7 +11,7 @@ export default function ContattiPage() {
       <section className="relative py-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 to-retro-dark" />
         <div className="relative z-10">
-          <h1 className="font-logo text-4xl md:text-5xl tracking-wider mb-4">
+          <h1 className="font-logo text-4xl md:text-5xl tracking-wider pl-[0.05em] mb-4">
             <span className="text-neon-blue">CONTATTI</span>
           </h1>
           <p className="text-text-medium text-lg max-w-xl mx-auto">
@@ -74,7 +74,7 @@ export default function ContattiPage() {
 
       <section className="py-12 px-4 bg-retro-darker">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-logo text-2xl md:text-3xl text-center mb-8 tracking-wider">
+          <h2 className="font-logo text-2xl md:text-3xl text-center mb-8 tracking-wider pl-[0.05em]">
             <span className="text-neon-blue">DOVE</span>{" "}
             <span className="text-neon-purple">TROVARCI</span>
           </h2>
