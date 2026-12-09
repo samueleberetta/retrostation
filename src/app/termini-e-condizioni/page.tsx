@@ -17,7 +17,7 @@ export default function TerminiCondizioniPage() {
 
         <h2 className="font-heading font-semibold text-xl mt-8 mb-3 text-neon-purple tracking-wider">2. Natura del Sito</h2>
         <p className="text-text-medium leading-relaxed">
-          Questo è un sito vetrina: presenta la nostra attività di compravendita di console, giochi e accessori retro
+          Questo è un sito vetrina: presenta la nostra attività di compravendita di videogiochi, console e accessori usati
           e i canali dove trovarci. Sul sito non è possibile acquistare né effettuare pagamenti.
         </p>
 

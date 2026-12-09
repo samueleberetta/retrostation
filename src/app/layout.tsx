@@ -7,9 +7,9 @@ import InstagramFab from "@/components/InstagramFab";
 import { Toaster } from "react-hot-toast";
 
 export const metadata: Metadata = {
-  title: "RetroStation 00's — Compriamo e vendiamo console retro",
+  title: "RetroStation 00's — Ritiro e vendita videogiochi e console usati",
   description:
-    "RetroStation compra e vende console, giochi e accessori retro: PlayStation, Nintendo, Xbox e altro. Trovaci su Vinted, eBay e Instagram.",
+    "RetroStation ritira e vende videogiochi, console e accessori usati, recenti e vecchi: PlayStation, Nintendo, Xbox e altro. Trovaci su Vinted, eBay e Instagram.",
 };
 
 export default function RootLayout({

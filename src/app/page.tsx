@@ -138,15 +138,15 @@ export default function HomePage() {
             <span className="text-neon-purple">FACCIAMO</span>
           </h2>
           <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
-            Diamo nuova vita alle console che ci hanno fatto crescere. Compriamo e vendiamo console, giochi e accessori retro.
+            Ritiriamo e vendiamo videogiochi, console e accessori usati, sia recenti che vecchi: dalla PS1 alla PS5, dal Game Boy alla Switch.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6 mb-10 sm:mb-12">
             <div className="bg-retro-card rounded-2xl border border-retro-border p-5 sm:p-8 neon-box">
               <p className="font-heading font-semibold text-xs tracking-wider text-neon-blue mb-2">VENDIAMO</p>
-              <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Cerchi una console retro?</h3>
+              <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Cerchi un gioco o una console?</h3>
               <p className="text-text-medium leading-relaxed mb-4 sm:mb-6">
-                Console, controller, giochi e accessori testati e funzionanti. Li mettiamo in vendita su
+                Videogiochi, console, controller e accessori usati, testati e funzionanti. Li mettiamo in vendita su
                 Vinted ed eBay: lì trovi sempre i pezzi disponibili e puoi acquistare in sicurezza.
               </p>
               <a href="#dove-trovarci" className="inline-flex items-center gap-2 font-heading font-semibold text-sm tracking-wider text-neon-blue hover:opacity-80">
@@ -154,10 +154,10 @@ export default function HomePage() {
               </a>
             </div>
             <div className="bg-retro-card rounded-2xl border border-retro-border p-5 sm:p-8 neon-box">
-              <p className="font-heading font-semibold text-xs tracking-wider text-neon-purple mb-2">COMPRIAMO</p>
-              <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Hai una console in un cassetto?</h3>
+              <p className="font-heading font-semibold text-xs tracking-wider text-neon-purple mb-2">RITIRIAMO</p>
+              <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Hai giochi o console che non usi più?</h3>
               <p className="text-text-medium leading-relaxed mb-4 sm:mb-6">
-                Compriamo console, giochi, controller e accessori retro. Scrivici su Instagram a{" "}
+                Ritiriamo videogiochi, console, controller e accessori usati, recenti e vecchi: dai giochi PS4 e PS5 a quelli per PS1 e Game Boy. Scrivici su Instagram a{" "}
                 <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
                   {LINKS.instagramHandle}
                 </a>{" "}
@@ -212,7 +212,7 @@ export default function HomePage() {
             <span className="text-neon-purple">VENDERCI QUALCOSA?</span>
           </h2>
           <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
-            Compriamo console, giochi, controller e accessori retro. Il modo più veloce per proporceli è un messaggio su Instagram.
+            Ritiriamo videogiochi, console, controller e accessori usati, sia recenti che vecchi. Il modo più veloce per proporceli è un messaggio su Instagram.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-5 mb-8 sm:mb-10">

@@ -13,7 +13,7 @@ export default function ChiSiamoPage() {
             <span className="text-neon-purple">SIAMO</span>
           </h1>
           <p className="text-text-medium text-base sm:text-lg max-w-xl mx-auto">
-            Compriamo e vendiamo console, giochi e accessori retro.
+            Ritiriamo e vendiamo videogiochi e console usati, recenti e vecchi.
           </p>
         </div>
       </section>
@@ -27,11 +27,15 @@ export default function ChiSiamoPage() {
             storia dei videogiochi.
           </p>
           <p>
-            <strong className="text-text-dark">Compriamo</strong> console, giochi,
-            controller e accessori da chi non li usa più, e{" "}
+            <strong className="text-text-dark">Ritiriamo</strong> videogiochi, console,
+            controller e accessori usati da chi non li usa più, e{" "}
             <strong className="text-text-dark">li rivendiamo</strong> a chi vuole
             tornare a giocarci. I nostri articoli in vendita li trovi su Vinted ed
             eBay; per venderci qualcosa basta scriverci su Instagram.
+          </p>
+          <p>
+            Non solo vecchie glorie: ritiriamo anche giochi e console recenti,
+            come quelli per PS4, PS5, Switch e Xbox.
           </p>
           <p>
             Ogni console passa attraverso i nostri test: pulizia, verifica
