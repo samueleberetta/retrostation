@@ -15,7 +15,7 @@ export default function Footer() {
               <span className="text-neon-purple">STATION</span>
             </h3>
             <p className="text-text-medium text-sm leading-relaxed">
-              Ritiriamo e vendiamo videogiochi e console usati, recenti e vecchi. Rivivi la tua infanzia, ovunque.
+              Compriamo e vendiamo videogiochi, console e accessori, funzionanti e per ricambi. Rivivi la tua infanzia, ovunque.
             </p>
           </div>
 

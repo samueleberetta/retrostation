@@ -164,7 +164,7 @@ export default function HomePage() {
             <span className="text-neon-purple">FACCIAMO</span>
           </h2>
           <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
-            Ritiriamo e vendiamo videogiochi, console e accessori usati, sia recenti che vecchi: dalla PS1 alla PS5, dal Game Boy alla Switch, e molto altro.
+            Compriamo e vendiamo videogiochi, console e accessori, recenti e vecchi, sia perfettamente funzionanti sia per ricambi: dalla PS1 alla PS5, dal Game Boy alla Switch, e molto altro.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6">
@@ -172,7 +172,7 @@ export default function HomePage() {
               <p className="font-heading font-semibold text-xs tracking-wider text-neon-blue mb-2">VENDIAMO</p>
               <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Cerchi un gioco o una console?</h3>
               <p className="text-text-medium leading-relaxed mb-4 sm:mb-6">
-                Videogiochi, console, controller e accessori usati: sia funzionanti, sia giochi e accessori per ricambi. Li mettiamo in vendita su
+                Videogiochi, console e accessori, sia perfettamente funzionanti sia per ricambi. Li mettiamo in vendita su
                 Vinted ed eBay: lì trovi sempre i pezzi disponibili e puoi acquistare in sicurezza.
               </p>
               <a href="#dove-trovarci" className="inline-flex items-center gap-2 font-heading font-semibold text-sm tracking-wider text-neon-blue hover:opacity-80">
@@ -183,7 +183,7 @@ export default function HomePage() {
               <p className="font-heading font-semibold text-xs tracking-wider text-neon-purple mb-2">RITIRIAMO</p>
               <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Hai giochi o console che non usi più?</h3>
               <p className="text-text-medium leading-relaxed mb-4 sm:mb-6">
-                Ritiriamo videogiochi, console, controller e accessori usati, recenti e vecchi: PlayStation, Nintendo, Xbox e molto altro. Scrivici su Instagram a{" "}
+                Compriamo videogiochi, console e accessori, sia perfettamente funzionanti sia per ricambi: PlayStation, Nintendo, Xbox e molto altro. Scrivici su Instagram a{" "}
                 <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
                   {LINKS.instagramHandle}
                 </a>{" "}
