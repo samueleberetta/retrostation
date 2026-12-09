@@ -11,7 +11,7 @@ export default function ContattiPage() {
       <section className="relative py-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 to-retro-dark" />
         <div className="relative z-10">
-          <h1 className="font-heading text-4xl md:text-5xl tracking-wider mb-4">
+          <h1 className="font-heading font-semibold text-4xl md:text-5xl tracking-wider mb-4">
             <span className="text-neon-blue">CONTATTI</span>
           </h1>
           <p className="text-text-medium text-lg max-w-xl mx-auto">
@@ -26,7 +26,7 @@ export default function ContattiPage() {
             <span className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600 text-white mb-4">
               <InstagramIcon className="w-6 h-6" />
             </span>
-            <h2 className="font-heading text-xl text-text-dark tracking-wider mb-2">VUOI VENDERCI QUALCOSA?</h2>
+            <h2 className="font-heading font-semibold text-xl text-text-dark tracking-wider mb-2">VUOI VENDERCI QUALCOSA?</h2>
             <p className="text-text-medium leading-relaxed mb-6 flex-1">
               Mandaci un DM su Instagram a{" "}
               <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
@@ -41,7 +41,7 @@ export default function ContattiPage() {
             <span className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-neon-blue to-neon-purple text-white mb-4">
               <MailIcon className="w-6 h-6" />
             </span>
-            <h2 className="font-heading text-xl text-text-dark tracking-wider mb-4">RECAPITI</h2>
+            <h2 className="font-heading font-semibold text-xl text-text-dark tracking-wider mb-4">RECAPITI</h2>
             <dl className="space-y-4 text-text-medium">
               <div>
                 <dt className="font-semibold text-text-dark">Instagram</dt>
@@ -74,7 +74,7 @@ export default function ContattiPage() {
 
       <section className="py-12 px-4 bg-retro-darker">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading text-2xl md:text-3xl text-center mb-8 tracking-wider">
+          <h2 className="font-heading font-semibold text-2xl md:text-3xl text-center mb-8 tracking-wider">
             <span className="text-neon-blue">DOVE</span>{" "}
             <span className="text-neon-purple">TROVARCI</span>
           </h2>

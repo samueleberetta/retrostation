@@ -8,7 +8,7 @@ export default function ChiSiamoPage() {
       <section className="relative py-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 to-retro-dark" />
         <div className="relative z-10">
-          <h1 className="font-heading text-4xl md:text-5xl tracking-wider mb-4">
+          <h1 className="font-heading font-semibold text-4xl md:text-5xl tracking-wider mb-4">
             <span className="text-neon-blue">CHI</span>{" "}
             <span className="text-neon-purple">SIAMO</span>
           </h1>
@@ -48,15 +48,15 @@ export default function ChiSiamoPage() {
           <div className="flex flex-col sm:flex-row gap-3 pt-4">
             <Link
               href="/#dove-trovarci"
-              className="inline-flex justify-center rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-6 py-3 font-heading text-sm tracking-wider hover:opacity-90 transition-opacity"
+              className="inline-flex justify-center rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-6 py-3 font-heading font-semibold text-sm tracking-wider hover:opacity-90 transition-opacity"
             >
               DOVE TROVARCI
             </Link>
             <Link
               href="/#vendi-a-noi"
-              className="inline-flex justify-center rounded-lg border border-neon-purple/60 text-neon-purple px-6 py-3 font-heading text-sm tracking-wider hover:bg-neon-purple/10 transition-colors"
+              className="inline-flex justify-center rounded-lg border border-neon-purple/60 text-neon-purple px-6 py-3 font-heading font-semibold text-sm tracking-wider hover:bg-neon-purple/10 transition-colors"
             >
-              VENDI A NOI
+              VENDI I TUOI GIOCHI
             </Link>
           </div>
         </div>

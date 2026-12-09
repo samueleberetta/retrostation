@@ -23,7 +23,7 @@ export default function SellToUsButton({
         }
         window.open(LINKS.instagramDm, "_blank", "noopener,noreferrer");
       }}
-      className={`inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600 text-white px-6 py-3 font-heading text-sm sm:text-base tracking-wider hover:opacity-90 transition-opacity ${className}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600 text-white px-6 py-3 font-heading font-semibold text-sm sm:text-base tracking-wider hover:opacity-90 transition-opacity ${className}`}
     >
       <InstagramIcon className="w-5 h-5" />
       {label}

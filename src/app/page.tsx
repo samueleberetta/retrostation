@@ -93,14 +93,14 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 via-retro-dark to-retro-dark" />
         <div className="absolute inset-0 pixel-grid" />
         <div className="relative z-10 max-w-4xl mx-auto">
-          <h1 className="font-heading text-3xl sm:text-5xl md:text-7xl tracking-wider mb-2">
+          <h1 className="font-logo text-3xl sm:text-5xl md:text-7xl tracking-wider mb-2">
             <span className="text-neon-blue neon-glow">RETRO</span>
             <span className="text-neon-purple">STATION</span>
           </h1>
-          <p className="font-heading text-lg md:text-xl text-neon-blue/60 tracking-widest mb-4">
+          <p className="font-logo text-lg md:text-xl text-neon-blue/60 tracking-widest mb-4">
             00&apos;s
           </p>
-          <p className="font-heading text-xl md:text-3xl tracking-wider mb-6">
+          <p className="font-heading font-semibold text-xl md:text-3xl tracking-wider mb-6">
             <span className="text-text-medium">RetroStation è </span>
             <Typewriter
               text={["nostalgia", "gaming", "passione"]}
@@ -121,15 +121,15 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
             <a
               href="#dove-trovarci"
-              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-6 py-3 text-sm sm:px-8 sm:text-lg font-heading tracking-wider hover:opacity-90 transition-opacity"
+              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-6 py-3 text-sm sm:px-8 sm:text-lg font-heading font-semibold tracking-wider hover:opacity-90 transition-opacity"
             >
               COMPRA DA NOI
             </a>
             <a
               href="#vendi-a-noi"
-              className="group inline-flex items-center gap-2 rounded-lg border border-neon-purple/60 text-neon-purple px-6 py-3 text-sm sm:px-8 sm:text-lg font-heading tracking-wider hover:bg-neon-purple/10 hover:border-neon-purple transition-colors"
+              className="group inline-flex items-center gap-2 rounded-lg border border-neon-purple/60 text-neon-purple px-6 py-3 text-sm sm:px-8 sm:text-lg font-heading font-semibold tracking-wider hover:bg-neon-purple/10 hover:border-neon-purple transition-colors"
             >
-              VENDI A NOI
+              VENDI I TUOI GIOCHI
               <ArrowIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
             </a>
           </div>
@@ -139,7 +139,7 @@ export default function HomePage() {
       {/* Cosa facciamo */}
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-heading font-semibold text-2xl md:text-3xl text-center mb-4 tracking-wider">
             <span className="text-neon-blue">COSA</span>{" "}
             <span className="text-neon-purple">FACCIAMO</span>
           </h2>
@@ -149,19 +149,19 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
             <div className="bg-retro-card rounded-2xl border border-retro-border p-8 neon-box">
-              <p className="font-heading text-xs tracking-widest text-neon-blue mb-2">VENDIAMO</p>
-              <h3 className="font-heading text-xl md:text-2xl text-text-dark tracking-wider mb-3">Cerchi una console retro?</h3>
+              <p className="font-heading font-semibold text-xs tracking-wider text-neon-blue mb-2">VENDIAMO</p>
+              <h3 className="font-heading font-semibold text-xl md:text-2xl text-text-dark tracking-wider mb-3">Cerchi una console retro?</h3>
               <p className="text-text-medium leading-relaxed mb-6">
                 Console, controller, giochi e accessori testati e funzionanti. Li mettiamo in vendita su
                 Vinted ed eBay: lì trovi sempre i pezzi disponibili e puoi acquistare in sicurezza.
               </p>
-              <a href="#dove-trovarci" className="inline-flex items-center gap-2 font-heading text-sm tracking-wider text-neon-blue hover:opacity-80">
+              <a href="#dove-trovarci" className="inline-flex items-center gap-2 font-heading font-semibold text-sm tracking-wider text-neon-blue hover:opacity-80">
                 DOVE TROVARCI <ArrowIcon />
               </a>
             </div>
             <div className="bg-retro-card rounded-2xl border border-retro-border p-8 neon-box">
-              <p className="font-heading text-xs tracking-widest text-neon-purple mb-2">COMPRIAMO</p>
-              <h3 className="font-heading text-xl md:text-2xl text-text-dark tracking-wider mb-3">Hai una console in un cassetto?</h3>
+              <p className="font-heading font-semibold text-xs tracking-wider text-neon-purple mb-2">COMPRIAMO</p>
+              <h3 className="font-heading font-semibold text-xl md:text-2xl text-text-dark tracking-wider mb-3">Hai una console in un cassetto?</h3>
               <p className="text-text-medium leading-relaxed mb-6">
                 Compriamo console, giochi, controller e accessori retro. Scrivici su Instagram a{" "}
                 <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
@@ -169,13 +169,13 @@ export default function HomePage() {
                 </a>{" "}
                 con qualche foto e ti facciamo un&apos;offerta.
               </p>
-              <a href="#vendi-a-noi" className="inline-flex items-center gap-2 font-heading text-sm tracking-wider text-neon-purple hover:opacity-80">
+              <a href="#vendi-a-noi" className="inline-flex items-center gap-2 font-heading font-semibold text-sm tracking-wider text-neon-purple hover:opacity-80">
                 COME VENDERCI UN ARTICOLO <ArrowIcon />
               </a>
             </div>
           </div>
 
-          <h3 className="font-heading text-sm text-center text-text-medium tracking-widest mb-5">TRATTIAMO</h3>
+          <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-5">TRATTIAMO</h3>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-md sm:max-w-none mx-auto">
             {categories.map((name) => (
               <div
@@ -186,7 +186,7 @@ export default function HomePage() {
                   <CategoryIcon name={name} />
                 </div>
                 <div className="absolute inset-0 flex items-end justify-center pb-2 sm:pb-3">
-                  <p className="font-heading text-[10px] md:text-xs text-text-medium text-center bg-retro-dark/80 backdrop-blur-sm rounded-lg py-1 px-2 group-hover:text-neon-blue transition-colors duration-300 tracking-wider">
+                  <p className="font-heading font-semibold text-[10px] md:text-xs text-text-medium text-center bg-retro-dark/80 backdrop-blur-sm rounded-lg py-1 px-2 group-hover:text-neon-blue transition-colors duration-300 tracking-wider">
                     {name}
                   </p>
                 </div>
@@ -199,7 +199,7 @@ export default function HomePage() {
       {/* Dove trovarci */}
       <section id="dove-trovarci" className="py-16 px-4 bg-retro-darker scroll-mt-20">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-heading font-semibold text-2xl md:text-3xl text-center mb-4 tracking-wider">
             <span className="text-neon-blue">DOVE</span>{" "}
             <span className="text-neon-purple">TROVARCI</span>
           </h2>
@@ -213,7 +213,7 @@ export default function HomePage() {
       {/* Vendi a noi */}
       <section id="vendi-a-noi" className="py-16 px-4 scroll-mt-20">
         <div className="max-w-5xl mx-auto">
-          <h2 className="font-heading text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-heading font-semibold text-2xl md:text-3xl text-center mb-4 tracking-wider">
             <span className="text-neon-blue">VUOI</span>{" "}
             <span className="text-neon-purple">VENDERCI QUALCOSA?</span>
           </h2>
@@ -224,10 +224,10 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
             {sellSteps.map((step) => (
               <div key={step.n} className="bg-retro-card rounded-2xl border border-retro-border p-6">
-                <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-br from-neon-blue to-neon-purple font-heading text-white mb-4">
+                <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-br from-neon-blue to-neon-purple font-heading font-semibold text-white mb-4">
                   {step.n}
                 </span>
-                <h3 className="font-heading text-lg text-text-dark tracking-wider mb-2">{step.title}</h3>
+                <h3 className="font-heading font-semibold text-lg text-text-dark tracking-wider mb-2">{step.title}</h3>
                 <p className="text-text-medium leading-relaxed">{step.text}</p>
               </div>
             ))}
@@ -235,9 +235,6 @@ export default function HomePage() {
 
           <div className="text-center">
             <SellToUsButton label="SCRIVICI" />
-            <p className="text-text-medium text-sm mt-3">
-              Copiamo per te un messaggio già pronto da incollare nel DM.
-            </p>
           </div>
         </div>
       </section>

@@ -13,7 +13,7 @@ export default function InstagramFab() {
       <span className="flex items-center justify-center w-14 h-14 rounded-full bg-retro-dark text-white group-hover:bg-retro-darker transition-colors">
         <InstagramIcon className="w-7 h-7" />
       </span>
-      <span className="pointer-events-none absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-lg bg-retro-dark border border-retro-border px-3 py-1.5 text-xs font-heading tracking-wider text-text-dark opacity-0 group-hover:opacity-100 transition-opacity">
+      <span className="pointer-events-none absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-lg bg-retro-dark border border-retro-border px-3 py-1.5 text-xs font-heading font-semibold tracking-wider text-text-dark opacity-0 group-hover:opacity-100 transition-opacity">
         Seguici su Instagram
       </span>
     </a>

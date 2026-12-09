@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <h3 className="font-heading text-lg sm:text-xl mb-4">
+            <h3 className="font-logo text-lg sm:text-xl mb-4">
               <span className="text-neon-blue">RETRO</span>
               <span className="text-neon-purple">STATION</span>
             </h3>
@@ -20,7 +20,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-heading text-sm uppercase tracking-wider text-neon-blue mb-4">Il sito</h4>
+            <h4 className="font-heading font-semibold text-sm uppercase tracking-wider text-neon-blue mb-4">Il sito</h4>
             <ul className="space-y-2 text-sm">
               <li><Link href="/chi-siamo" className={linkClass}>Chi siamo</Link></li>
               <li><Link href="/#dove-trovarci" className={linkClass}>Dove trovarci</Link></li>
@@ -30,7 +30,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-heading text-sm uppercase tracking-wider text-neon-blue mb-4">Trovaci su</h4>
+            <h4 className="font-heading font-semibold text-sm uppercase tracking-wider text-neon-blue mb-4">Trovaci su</h4>
             <ul className="space-y-2 text-sm">
               <li>
                 <a href={LINKS.vinted} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${linkClass}`}>
@@ -56,7 +56,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-heading text-sm uppercase tracking-wider text-neon-blue mb-4">Legale</h4>
+            <h4 className="font-heading font-semibold text-sm uppercase tracking-wider text-neon-blue mb-4">Legale</h4>
             <ul className="space-y-2 text-sm">
               <li><Link href="/privacy-policy" className={linkClass}>Privacy Policy</Link></li>
               <li><Link href="/termini-e-condizioni" className={linkClass}>Termini e Condizioni</Link></li>

@@ -56,7 +56,7 @@ export default function CookieBanner() {
       <div className="max-w-4xl mx-auto bg-retro-card rounded-xl border border-retro-border p-6 neon-box">
         <div className="flex flex-col gap-4">
           <div>
-            <h3 className="font-heading text-lg text-text-dark mb-2 tracking-wider">
+            <h3 className="font-heading font-semibold text-lg text-text-dark mb-2 tracking-wider">
               Questo sito usa i cookie
             </h3>
             <p className="text-sm text-text-medium leading-relaxed">
@@ -113,27 +113,27 @@ export default function CookieBanner() {
           <div className="flex flex-wrap items-center gap-3">
             <button
               onClick={acceptAll}
-              className="px-6 py-2.5 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white text-sm font-heading tracking-wider hover:opacity-90 transition"
+              className="px-6 py-2.5 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white text-sm font-heading font-semibold tracking-wider hover:opacity-90 transition"
             >
               Accetta tutti
             </button>
             <button
               onClick={rejectAll}
-              className="px-6 py-2.5 rounded-lg bg-retro-darker text-text-dark text-sm font-heading tracking-wider border border-retro-border hover:border-neon-blue transition"
+              className="px-6 py-2.5 rounded-lg bg-retro-darker text-text-dark text-sm font-heading font-semibold tracking-wider border border-retro-border hover:border-neon-blue transition"
             >
               Rifiuta
             </button>
             {showDetails ? (
               <button
                 onClick={saveCustom}
-                className="px-6 py-2.5 rounded-lg border border-neon-blue text-neon-blue text-sm font-heading tracking-wider hover:bg-neon-blue hover:text-white transition"
+                className="px-6 py-2.5 rounded-lg border border-neon-blue text-neon-blue text-sm font-heading font-semibold tracking-wider hover:bg-neon-blue hover:text-white transition"
               >
                 Salva
               </button>
             ) : (
               <button
                 onClick={() => setShowDetails(true)}
-                className="px-6 py-2.5 rounded-lg border border-retro-border text-text-medium text-sm font-heading tracking-wider hover:border-neon-purple hover:text-neon-purple transition"
+                className="px-6 py-2.5 rounded-lg border border-retro-border text-text-medium text-sm font-heading font-semibold tracking-wider hover:border-neon-purple hover:text-neon-purple transition"
               >
                 Personalizza
               </button>

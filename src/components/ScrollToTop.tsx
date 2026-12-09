@@ -46,7 +46,7 @@ export default function ScrollToTop({ threshold = 400 }: ScrollToTopProps) {
         <path d="M12 19V5" />
         <path d="m5 12 7-7 7 7" />
       </svg>
-      <span className="pointer-events-none absolute left-full ml-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-lg bg-retro-dark border border-retro-border px-3 py-1.5 text-xs font-heading tracking-wider text-text-dark opacity-0 group-hover:opacity-100 transition-opacity">
+      <span className="pointer-events-none absolute left-full ml-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-lg bg-retro-dark border border-retro-border px-3 py-1.5 text-xs font-heading font-semibold tracking-wider text-text-dark opacity-0 group-hover:opacity-100 transition-opacity">
         Torna in cima
       </span>
     </button>

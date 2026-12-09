@@ -26,8 +26,10 @@ const config: Config = {
         },
       },
       fontFamily: {
-        heading: ["'Orbitron'", "'Rajdhani'", "system-ui", "sans-serif"],
-        body: ["'Rajdhani'", "'Inter'", "system-ui", "sans-serif"],
+        // Orbitron solo per il logo; titoli, bottoni e testo usano font leggibili.
+        logo: ["'Orbitron'", "system-ui", "sans-serif"],
+        heading: ["'Space Grotesk'", "'Inter'", "system-ui", "sans-serif"],
+        body: ["'Inter'", "system-ui", "sans-serif"],
       },
     },
   },

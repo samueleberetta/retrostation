@@ -3,18 +3,18 @@ import Link from "next/link";
 export default function CookiePolicyPage() {
   return (
     <section className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="font-heading text-3xl text-neon-blue mb-8 tracking-wider">COOKIE POLICY</h1>
+      <h1 className="font-heading font-semibold text-3xl text-neon-blue mb-8 tracking-wider">COOKIE POLICY</h1>
       <p className="text-sm text-text-medium mb-8">Ultimo aggiornamento: Dicembre 2026</p>
 
       <div className="prose prose-sm max-w-none text-text-dark space-y-6">
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">1. Cosa sono i Cookie</h2>
+        <h2 className="font-heading font-semibold text-xl mt-8 mb-3 text-neon-purple tracking-wider">1. Cosa sono i Cookie</h2>
         <p className="text-text-medium leading-relaxed">
           Piccoli file di testo memorizzati sul tuo dispositivo per far funzionare il sito e migliorare l&apos;esperienza.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">2. Cookie Utilizzati</h2>
+        <h2 className="font-heading font-semibold text-xl mt-8 mb-3 text-neon-purple tracking-wider">2. Cookie Utilizzati</h2>
 
-        <h3 className="font-heading text-lg mt-6 mb-2 text-text-dark">2.1 Necessari</h3>
+        <h3 className="font-heading font-semibold text-lg mt-6 mb-2 text-text-dark">2.1 Necessari</h3>
         <p className="text-text-medium leading-relaxed">
           Essenziali, non disattivabili. Memorizzano le tue preferenze sui cookie.
         </p>
@@ -37,27 +37,27 @@ export default function CookiePolicyPage() {
           </table>
         </div>
 
-        <h3 className="font-heading text-lg mt-6 mb-2 text-text-dark">2.2 Analitici</h3>
+        <h3 className="font-heading font-semibold text-lg mt-6 mb-2 text-text-dark">2.2 Analitici</h3>
         <p className="text-text-medium leading-relaxed">
           Misurano traffico e prestazioni. Solo con consenso. Dati aggregati e anonimi.
         </p>
 
-        <h3 className="font-heading text-lg mt-6 mb-2 text-text-dark">2.3 Marketing</h3>
+        <h3 className="font-heading font-semibold text-lg mt-6 mb-2 text-text-dark">2.3 Marketing</h3>
         <p className="text-text-medium leading-relaxed">
           Per annunci pertinenti. Solo con consenso.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">3. Base Giuridica</h2>
+        <h2 className="font-heading font-semibold text-xl mt-8 mb-3 text-neon-purple tracking-wider">3. Base Giuridica</h2>
         <p className="text-text-medium leading-relaxed">
           Cookie tecnici: nessun consenso richiesto. Analitici e marketing: consenso esplicito via banner.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">4. Gestione</h2>
+        <h2 className="font-heading font-semibold text-xl mt-8 mb-3 text-neon-purple tracking-wider">4. Gestione</h2>
         <p className="text-text-medium leading-relaxed">
           Modifica le preferenze dal browser o cancellando i dati di navigazione.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">5. Diritti</h2>
+        <h2 className="font-heading font-semibold text-xl mt-8 mb-3 text-neon-purple tracking-wider">5. Diritti</h2>
         <p className="text-text-medium leading-relaxed">
           I link a Vinted, eBay e Instagram portano a siti di terzi, che usano i propri cookie secondo le loro policy.
         </p>
@@ -65,7 +65,7 @@ export default function CookiePolicyPage() {
           Vedi la nostra <Link href="/privacy-policy" className="text-neon-blue underline">Privacy Policy</Link>.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">6. Contatti</h2>
+        <h2 className="font-heading font-semibold text-xl mt-8 mb-3 text-neon-purple tracking-wider">6. Contatti</h2>
         <p className="text-text-medium leading-relaxed">
           Scrivici: <a href="mailto:retrostation@gmail.com" className="text-neon-blue">retrostation@gmail.com</a>.
         </p>
