@@ -9,17 +9,17 @@ const ritiroCategorie = [
   {
     icon: "PlayStation",
     title: "PlayStation",
-    text: "Dalla PS1 alla PS5, oltre a PSP e PS Vita.",
+    text: "Console, giochi e accessori: dalla PS1 alla PS5, oltre a PSP e PS Vita.",
   },
   {
     icon: "Nintendo",
     title: "Nintendo",
-    text: "Dal Nintendo DS e Wii fino a Switch, ma anche Game Boy, 3DS, GameCube, Nintendo 64, SNES e NES.",
+    text: "Console, giochi e accessori: dal Nintendo DS e Wii fino a Switch, ma anche Game Boy, 3DS, GameCube, Nintendo 64, SNES e NES.",
   },
   {
     icon: "Xbox",
     title: "Xbox",
-    text: "Xbox Classic, Xbox 360, Xbox One, Xbox Series X/S e relativi accessori.",
+    text: "Console, giochi e accessori: Xbox Classic, Xbox 360, Xbox One e Xbox Series X/S.",
   },
   {
     icon: "Lotti",
@@ -220,9 +220,9 @@ export default function HomePage() {
             <span className="text-neon-purple">VIDEOGIOCHI E CONSOLE IN BLOCCO</span>
           </h2>
           <p className="text-text-medium text-center max-w-3xl mx-auto mb-8 sm:mb-12 text-base sm:text-lg leading-relaxed">
-            Hai vecchi videogiochi e console a prendere polvere? Vuoi liberare spazio, fare un gruzzoletto o
-            liquidare in fretta perché ti serve subito? RetroStation ritira lotti e collezioni, con un servizio
-            rapido, diretto e senza lunghe attese.
+            Hai vecchi videogiochi e console a prendere polvere? Dagli nuova vita: tra i tuoi giochi potrebbe
+            nascondersi qualche gemma rara, e potresti ritrovarti con un bel gruzzoletto che non ti aspettavi.
+            RetroStation ritira lotti e collezioni, con un servizio rapido, diretto e senza lunghe attese.
           </p>
 
           <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-4 sm:mb-5">COSA RITIRIAMO</h3>
