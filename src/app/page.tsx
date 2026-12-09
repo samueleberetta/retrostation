@@ -9,12 +9,12 @@ const ritiroCategorie = [
   {
     icon: "PlayStation",
     title: "PlayStation",
-    text: "Dalla PS1 alla PS5.",
+    text: "Dalla PS1 alla PS5, oltre a PSP e PS Vita.",
   },
   {
     icon: "Nintendo",
     title: "Nintendo",
-    text: "Dal Nintendo DS e Wii fino a Nintendo Switch.",
+    text: "Dal Nintendo DS e Wii fino a Switch, ma anche Game Boy, 3DS, GameCube, Nintendo 64, SNES e NES.",
   },
   {
     icon: "Xbox",
@@ -164,7 +164,7 @@ export default function HomePage() {
             <span className="text-neon-purple">FACCIAMO</span>
           </h2>
           <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
-            Ritiriamo e vendiamo videogiochi, console e accessori usati, sia recenti che vecchi: dalla PS1 alla PS5, dal Nintendo DS e Wii alla Switch.
+            Ritiriamo e vendiamo videogiochi, console e accessori usati, sia recenti che vecchi: dalla PS1 alla PS5, dal Game Boy alla Switch, e molto altro.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6">
@@ -183,7 +183,7 @@ export default function HomePage() {
               <p className="font-heading font-semibold text-xs tracking-wider text-neon-purple mb-2">RITIRIAMO</p>
               <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Hai giochi o console che non usi più?</h3>
               <p className="text-text-medium leading-relaxed mb-4 sm:mb-6">
-                Ritiriamo videogiochi, console, controller e accessori usati, recenti e vecchi: PlayStation dalla PS1 alla PS5, Nintendo dal DS e Wii alla Switch, e Xbox. Scrivici su Instagram a{" "}
+                Ritiriamo videogiochi, console, controller e accessori usati, recenti e vecchi: PlayStation, Nintendo, Xbox e molto altro. Scrivici su Instagram a{" "}
                 <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
                   {LINKS.instagramHandle}
                 </a>{" "}
@@ -226,7 +226,7 @@ export default function HomePage() {
           </p>
 
           <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-4 sm:mb-5">COSA RITIRIAMO</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 mb-10 sm:mb-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 mb-4 sm:mb-6">
             {ritiroCategorie.map((c) => (
               <div key={c.title} className="bg-retro-card rounded-2xl border border-retro-border p-4 sm:p-6 flex sm:block items-start gap-4">
                 <div className="w-12 h-12 sm:w-16 sm:h-16 shrink-0 text-neon-blue/60 sm:mb-3">
@@ -239,6 +239,11 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+
+          <p className="text-text-medium text-center text-sm sm:text-base max-w-3xl mx-auto mb-10 sm:mb-12">
+            <strong className="text-text-dark">E non solo:</strong> ritiriamo anche altri giochi e console, come Sega
+            Mega Drive, Saturn e Dreamcast, Atari e Neo Geo. Prendiamo un po&apos; di tutto: chiedici!
+          </p>
 
           <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-4 sm:mb-5">COME FUNZIONA</h3>
 

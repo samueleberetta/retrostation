@@ -23,7 +23,7 @@ export default function ChiSiamoPage() {
           <p>
             <strong className="text-neon-blue">RetroStation</strong> nasce dalla
             nostalgia per le console che ci hanno fatto crescere. PS1, PS2,
-            Nintendo DS, Wii, Xbox 360: ogni pezzo che passa da noi è un pezzo di
+            Nintendo 64, Game Boy, Wii: ogni pezzo che passa da noi è un pezzo di
             storia dei videogiochi.
           </p>
           <p>
