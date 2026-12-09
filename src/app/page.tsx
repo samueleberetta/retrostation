@@ -241,8 +241,7 @@ export default function HomePage() {
           </div>
 
           <p className="text-text-medium text-center text-sm sm:text-base max-w-3xl mx-auto mb-10 sm:mb-12">
-            <strong className="text-text-dark">E non solo:</strong> ritiriamo anche altri giochi e console, come Sega
-            Mega Drive, Saturn e Dreamcast, Atari e Neo Geo. Prendiamo un po&apos; di tutto: chiedici!
+            <strong className="text-text-dark">E non solo:</strong> scrivici per altre console, giochi o accessori.
           </p>
 
           <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-4 sm:mb-5">COME FUNZIONA</h3>
