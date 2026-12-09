@@ -42,7 +42,7 @@ const sellSteps = [
   {
     n: "3",
     title: "Ritiro e pagamento immediato",
-    text: "Organizziamo il ritiro rapido o la spedizione e paghiamo subito in contanti o con bonifico istantaneo.",
+    text: "Ritiriamo di persona in Brianza o organizziamo la spedizione, e paghiamo subito: in contanti o con bonifico istantaneo.",
   },
 ];
 

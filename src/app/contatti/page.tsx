@@ -64,6 +64,10 @@ export default function ContattiPage() {
                 <dd>Inverigo (CO)</dd>
               </div>
               <div>
+                <dt className="font-semibold text-text-dark">Ritiro di persona</dt>
+                <dd>In Brianza (altrimenti spedizione)</dd>
+              </div>
+              <div>
                 <dt className="font-semibold text-text-dark">P.IVA</dt>
                 <dd>04273720138</dd>
               </div>
