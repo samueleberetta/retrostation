@@ -4,28 +4,45 @@ import SellToUsButton from "@/components/SellToUsButton";
 import { ArrowIcon } from "@/components/icons";
 import { LINKS } from "@/lib/links";
 
-const categories = [
-  "PlayStation",
-  "Nintendo",
-  "Xbox",
-  "Altre console",
+// Testi del ritiro concordati con il cliente.
+const ritiroCategorie = [
+  {
+    icon: "PlayStation",
+    title: "PlayStation",
+    text: "PS1, PS2, PS3, PS4, PS5, PSP e PS Vita.",
+  },
+  {
+    icon: "Nintendo",
+    title: "Nintendo",
+    text: "Game Boy, DS, 3DS, Wii, GameCube, SNES, NES e Nintendo Switch.",
+  },
+  {
+    icon: "Xbox",
+    title: "Xbox",
+    text: "Xbox Classic, Xbox 360, Xbox One, Xbox Series X/S e relativi accessori.",
+  },
+  {
+    icon: "Lotti",
+    title: "Lotti e blocchi misti",
+    text: "Giochi, console, cavi e accessori ritirati in un'unica soluzione.",
+  },
 ];
 
 const sellSteps = [
   {
     n: "1",
-    title: "Scrivici su Instagram",
-    text: `Mandaci un DM a ${LINKS.instagramHandle} dicendoci cosa vuoi vendere: console, giochi, controller o accessori.`,
+    title: "Inviaci le foto",
+    text: `Mandaci su Instagram (${LINKS.instagramHandle}) le foto del materiale che vuoi cedere.`,
   },
   {
     n: "2",
-    title: "Mandaci le foto",
-    text: "Allega qualche foto e indica modello, condizioni e accessori inclusi.",
+    title: "Ne parliamo subito",
+    text: "Ti rispondiamo in tempi rapidi e troviamo il modo migliore per chiudere insieme.",
   },
   {
     n: "3",
-    title: "Ti facciamo un'offerta",
-    text: "Valutiamo l'articolo e ti rispondiamo con la nostra proposta.",
+    title: "Ritiro e pagamento immediato",
+    text: "Organizziamo il ritiro rapido o la spedizione e paghiamo subito in contanti o con bonifico istantaneo.",
   },
 ];
 
@@ -78,6 +95,15 @@ function CategoryIcon({ name }: { name: string }) {
           <rect x="30" y="28" width="20" height="4" rx="1" />
           <line x1="40" y1="55" x2="40" y2="60" />
           <rect x="30" y="60" width="20" height="3" rx="1" />
+        </svg>
+      );
+    case "Lotti":
+      return (
+        <svg viewBox="0 0 80 80" className={baseClass} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M40 14 66 26 40 38 14 26Z" />
+          <path d="M14 26v28l26 12 26-12V26" />
+          <path d="M40 38v28" />
+          <path d="M27 20l26 12" />
         </svg>
       );
     default:
@@ -141,7 +167,7 @@ export default function HomePage() {
             Ritiriamo e vendiamo videogiochi, console e accessori usati, sia recenti che vecchi: dalla PS1 alla PS5, dal Game Boy alla Switch.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6 mb-10 sm:mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6">
             <div className="bg-retro-card rounded-2xl border border-retro-border p-5 sm:p-8 neon-box">
               <p className="font-heading font-semibold text-xs tracking-wider text-neon-blue mb-2">VENDIAMO</p>
               <h3 className="font-heading font-semibold text-lg md:text-2xl text-text-dark tracking-wider mb-2 sm:mb-3">Cerchi un gioco o una console?</h3>
@@ -169,24 +195,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-5">TRATTIAMO</h3>
-          <div className="grid grid-cols-4 gap-2 sm:gap-3">
-            {categories.map((name) => (
-              <div
-                key={name}
-                className="retro-card group relative block bg-retro-card rounded-xl overflow-hidden border border-retro-border aspect-square"
-              >
-                <div className="absolute inset-0 p-3 pb-6 sm:p-5 text-neon-blue/30 group-hover:text-neon-blue/50 transition-colors duration-300">
-                  <CategoryIcon name={name} />
-                </div>
-                <div className="absolute inset-0 flex items-end justify-center pb-2 sm:pb-3">
-                  <p className="font-heading font-semibold text-[9px] sm:text-[10px] md:text-xs text-text-medium text-center bg-retro-dark/80 backdrop-blur-sm rounded-lg py-0.5 px-1 sm:py-1 sm:px-2 whitespace-nowrap group-hover:text-neon-blue transition-colors duration-300 tracking-wider">
-                    {name}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -206,14 +214,33 @@ export default function HomePage() {
 
       {/* Vendi a noi */}
       <section id="vendi-a-noi" className="py-12 sm:py-16 px-4 scroll-mt-20">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider pl-[0.05em]">
-            <span className="text-neon-blue">VUOI</span>{" "}
-            <span className="text-neon-purple">VENDERCI QUALCOSA?</span>
+            <span className="text-neon-blue">RITIRO</span>{" "}
+            <span className="text-neon-purple">VIDEOGIOCHI E CONSOLE IN BLOCCO</span>
           </h2>
-          <p className="text-text-medium text-center max-w-2xl mx-auto mb-8 sm:mb-10 text-base sm:text-lg">
-            Ritiriamo videogiochi, console, controller e accessori usati, sia recenti che vecchi. Il modo più veloce per proporceli è un messaggio su Instagram.
+          <p className="text-text-medium text-center max-w-3xl mx-auto mb-8 sm:mb-12 text-base sm:text-lg leading-relaxed">
+            Hai vecchi videogiochi e console a prendere polvere? Vuoi liberare spazio, fare un gruzzoletto o
+            liquidare in fretta perché ti serve subito? RetroStation ritira lotti e collezioni, con un servizio
+            rapido, diretto e senza lunghe attese.
           </p>
+
+          <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-4 sm:mb-5">COSA RITIRIAMO</h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 mb-10 sm:mb-12">
+            {ritiroCategorie.map((c) => (
+              <div key={c.title} className="bg-retro-card rounded-2xl border border-retro-border p-4 sm:p-6 flex sm:block items-start gap-4">
+                <div className="w-12 h-12 sm:w-16 sm:h-16 shrink-0 text-neon-blue/60 sm:mb-3">
+                  <CategoryIcon name={c.icon} />
+                </div>
+                <div>
+                  <h4 className="font-heading font-semibold text-base sm:text-lg text-text-dark tracking-wider mb-1 sm:mb-2">{c.title}</h4>
+                  <p className="text-text-medium text-sm sm:text-base leading-relaxed">{c.text}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <h3 className="font-heading font-semibold text-sm text-center text-text-medium tracking-wider mb-4 sm:mb-5">COME FUNZIONA</h3>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-5 mb-8 sm:mb-10">
             {sellSteps.map((step) => (
@@ -222,7 +249,7 @@ export default function HomePage() {
                   {step.n}
                 </span>
                 <h3 className="font-heading font-semibold text-base sm:text-lg text-text-dark tracking-wider mb-1 sm:mb-2">{step.title}</h3>
-                <p className="text-text-medium leading-relaxed">{step.text}</p>
+                <p className="text-text-medium text-sm sm:text-base leading-relaxed">{step.text}</p>
               </div>
             ))}
           </div>
