@@ -42,7 +42,7 @@ export default function Header() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="p-2 text-text-dark hover:text-pink-500 transition-colors"
+              className="hidden lg:inline-flex p-2 text-text-dark hover:text-pink-500 transition-colors"
             >
               <InstagramIcon className="w-6 h-6" />
             </a>

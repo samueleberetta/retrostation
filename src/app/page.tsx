@@ -161,7 +161,7 @@ export default function HomePage() {
                 <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
                   {LINKS.instagramHandle}
                 </a>{" "}
-                con qualche foto e ti facciamo un&apos;offerta.
+                con qualche foto per ricevere un&apos;offerta.
               </p>
               <a href="#vendi-a-noi" className="inline-flex items-center gap-2 font-heading font-semibold text-sm tracking-wider text-neon-purple hover:opacity-80">
                 COME VENDERCI UN ARTICOLO <ArrowIcon />
