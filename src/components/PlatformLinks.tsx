@@ -57,7 +57,7 @@ export default function PlatformLinks() {
           <div className="mb-3 sm:mb-4">{p.logo}</div>
           <h3 className="font-heading font-semibold text-lg sm:text-xl tracking-wider text-text-dark mb-1 sm:mb-2">{p.name}</h3>
           <p className="text-text-medium text-sm sm:text-base leading-relaxed mb-4 sm:mb-6 flex-1">{p.description}</p>
-          <span className={`inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r ${p.accent} text-white px-4 py-2.5 sm:px-5 sm:py-3 font-heading font-semibold text-sm tracking-wider group-hover:opacity-90 transition-opacity`}>
+          <span className={`self-start w-full max-w-[280px] md:max-w-none md:w-[262px] inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r ${p.accent} text-white px-5 py-2.5 sm:px-6 sm:py-3 font-heading font-semibold text-sm sm:text-base tracking-wider group-hover:opacity-90 transition-opacity`}>
             {p.cta}
             <ArrowIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
           </span>

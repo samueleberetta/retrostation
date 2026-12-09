@@ -231,7 +231,7 @@ export default function HomePage() {
             <SellToUsButton
               label="SCRIVICI"
               colorClass="bg-gradient-to-r from-neon-blue to-neon-purple"
-              className="w-full max-w-[280px] md:max-w-none md:w-[calc((100%-2.5rem)/3*0.8)]"
+              className="w-full max-w-[280px] md:max-w-none md:w-[262px]"
             />
           </div>
         </div>
