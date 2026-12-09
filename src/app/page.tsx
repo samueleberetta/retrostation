@@ -228,7 +228,11 @@ export default function HomePage() {
           </div>
 
           <div className="text-center">
-            <SellToUsButton label="SCRIVICI" />
+            <SellToUsButton
+              label="SCRIVICI"
+              colorClass="bg-gradient-to-r from-neon-blue to-neon-purple"
+              className="w-full md:w-[calc((100%-2.5rem)/3)]"
+            />
           </div>
         </div>
       </section>
