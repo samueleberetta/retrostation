@@ -1,29 +1,32 @@
-"use client";
-
-import { useState, useEffect } from "react";
-import Link from "next/link";
-import toast from "react-hot-toast";
-
-const VENDI_MESSAGE = `Ciao RetroStation! 👋
-Vorrei vendervi la mia console.
-
-• Modello:
-• Condizioni:
-• Accessori inclusi:
-• Foto (allegherò a seguire)
-
-Quanto mi potete offrire? Grazie!`;
-
-import { getActiveProducts } from "@/lib/products";
-import ProductCard from "@/components/ProductCard";
 import { Typewriter } from "@/components/ui/typewriter";
-import { Product } from "@/data/products";
+import PlatformLinks from "@/components/PlatformLinks";
+import SellToUsButton from "@/components/SellToUsButton";
+import { ArrowIcon } from "@/components/icons";
+import { LINKS } from "@/lib/links";
 
 const categories = [
-  { name: "PlayStation", marchio: "PlayStation" },
-  { name: "Nintendo", marchio: "Nintendo" },
-  { name: "Xbox", marchio: "Xbox" },
-  { name: "Altre console", marchio: "Altro" },
+  "PlayStation",
+  "Nintendo",
+  "Xbox",
+  "Altre console",
+];
+
+const sellSteps = [
+  {
+    n: "1",
+    title: "Scrivici su Instagram",
+    text: `Mandaci un DM a ${LINKS.instagramHandle} dicendoci cosa vuoi vendere: console, giochi, controller o accessori.`,
+  },
+  {
+    n: "2",
+    title: "Mandaci le foto",
+    text: "Allega qualche foto e indica modello, condizioni e accessori inclusi.",
+  },
+  {
+    n: "3",
+    title: "Ti facciamo un'offerta",
+    text: "Valutiamo l'articolo e ti rispondiamo con la nostra proposta.",
+  },
 ];
 
 function CategoryIcon({ name }: { name: string }) {
@@ -66,7 +69,6 @@ function CategoryIcon({ name }: { name: string }) {
           <circle cx="40" cy="40" r="12" />
         </svg>
       );
-    case "Console":
     case "Altre console":
       return (
         <svg viewBox="0 0 80 80" className={baseClass} fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -78,57 +80,14 @@ function CategoryIcon({ name }: { name: string }) {
           <rect x="30" y="60" width="20" height="3" rx="1" />
         </svg>
       );
-    case "Controller":
-      return (
-        <svg viewBox="0 0 80 80" className={baseClass} fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M20 35 Q20 25 30 25 L50 25 Q60 25 60 35 L62 50 Q63 58 55 58 L50 50 L30 50 L25 58 Q17 58 18 50Z" />
-          <line x1="26" y1="37" x2="34" y2="37" />
-          <line x1="30" y1="33" x2="30" y2="41" />
-          <circle cx="50" cy="33" r="2" fill="currentColor" />
-          <circle cx="54" cy="37" r="2" fill="currentColor" />
-          <circle cx="46" cy="37" r="2" fill="currentColor" />
-          <circle cx="50" cy="41" r="2" fill="currentColor" />
-        </svg>
-      );
-    case "Giochi":
-      return (
-        <svg viewBox="0 0 80 80" className={baseClass} fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-          <rect x="22" y="15" width="36" height="50" rx="3" />
-          <rect x="26" y="20" width="28" height="18" rx="2" />
-          <rect x="30" y="44" width="8" height="4" rx="1" />
-          <rect x="42" y="44" width="8" height="4" rx="1" />
-          <circle cx="40" cy="55" r="3" />
-          <line x1="22" y1="42" x2="58" y2="42" />
-        </svg>
-      );
-    case "Accessori":
-      return (
-        <svg viewBox="0 0 80 80" className={baseClass} fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-          <rect x="20" y="30" width="40" height="25" rx="3" />
-          <line x1="30" y1="30" x2="25" y2="22" />
-          <line x1="50" y1="30" x2="55" y2="22" />
-          <rect x="24" y="35" width="12" height="8" rx="1" />
-          <rect x="44" y="35" width="12" height="8" rx="1" />
-          <circle cx="40" cy="48" r="3" />
-          <line x1="20" y1="55" x2="60" y2="55" />
-        </svg>
-      );
     default:
       return null;
   }
 }
 
 export default function HomePage() {
-  const [products, setProducts] = useState<Product[]>([]);
-
-  useEffect(() => {
-    getActiveProducts().then((all) => {
-      setProducts(all.slice(0, 4));
-    });
-  }, []);
-
   return (
-    <main>
+    <>
       {/* Hero */}
       <section className="relative overflow-hidden py-24 px-4 text-center retro-scanlines">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 via-retro-dark to-retro-dark" />
@@ -153,110 +112,135 @@ export default function HomePage() {
               cursorChar="_"
             />
           </p>
-          <p className="text-text-medium text-base md:text-xl mb-8 max-w-2xl mx-auto text-balance leading-relaxed">
-            Acquistiamo e vendiamo console e accessori di retrogaming: PlayStation, Nintendo, Xbox e tante altre.
+          <p className="text-text-dark text-lg md:text-2xl mb-3 max-w-2xl mx-auto text-balance leading-relaxed font-semibold">
+            Compriamo e vendiamo console, giochi e accessori retro.
+          </p>
+          <p className="text-text-medium text-base md:text-lg mb-8 max-w-2xl mx-auto text-balance leading-relaxed">
+            I nostri articoli li trovi su Vinted ed eBay. Vuoi vendere qualcosa? Scrivici su Instagram.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
-            <Link
-              href="/catalogo"
-              className="inline-block rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-5 py-2 text-sm sm:px-8 sm:py-3 sm:text-lg font-heading tracking-wider hover:opacity-90 transition-opacity"
+            <a
+              href="#dove-trovarci"
+              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-6 py-3 text-sm sm:px-8 sm:text-lg font-heading tracking-wider hover:opacity-90 transition-opacity"
             >
-              ESPLORA IL CATALOGO
-            </Link>
-            <button
-              type="button"
-              onClick={async () => {
-                try {
-                  await navigator.clipboard.writeText(VENDI_MESSAGE);
-                  toast.success("Messaggio copiato! Incollalo nel DM.", {
-                    duration: 4000,
-                  });
-                } catch {
-                  // Fallback silenzioso se il clipboard non e' disponibile
-                }
-                window.open(
-                  "https://ig.me/m/retrostation00s",
-                  "_blank",
-                  "noopener,noreferrer"
-                );
-              }}
-              className="group inline-flex items-center gap-2 rounded-lg border border-neon-purple/60 text-neon-purple px-4 py-1.5 text-xs sm:px-5 sm:py-2 sm:text-sm font-heading tracking-wider hover:bg-neon-purple/10 hover:border-neon-purple transition-colors"
+              COMPRA DA NOI
+            </a>
+            <a
+              href="#vendi-a-noi"
+              className="group inline-flex items-center gap-2 rounded-lg border border-neon-purple/60 text-neon-purple px-6 py-3 text-sm sm:px-8 sm:text-lg font-heading tracking-wider hover:bg-neon-purple/10 hover:border-neon-purple transition-colors"
             >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform group-hover:translate-x-0.5"
-                aria-hidden="true"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg>
-              VENDI LA TUA CONSOLE
-            </button>
+              VENDI A NOI
+              <ArrowIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+            </a>
           </div>
         </div>
       </section>
 
-      {/* Categories */}
+      {/* Cosa facciamo */}
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading text-2xl md:text-3xl text-center mb-10 tracking-wider">
-            <span className="text-neon-blue">CATEGORIE</span>
+          <h2 className="font-heading text-2xl md:text-3xl text-center mb-4 tracking-wider">
+            <span className="text-neon-blue">COSA</span>{" "}
+            <span className="text-neon-purple">FACCIAMO</span>
           </h2>
+          <p className="text-text-medium text-center max-w-2xl mx-auto mb-10 text-lg">
+            Diamo nuova vita alle console che ci hanno fatto crescere. Le compriamo, le controlliamo e le rimettiamo in circolo.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            <div className="bg-retro-card rounded-2xl border border-retro-border p-8 neon-box">
+              <p className="font-heading text-xs tracking-widest text-neon-blue mb-2">VENDIAMO</p>
+              <h3 className="font-heading text-xl md:text-2xl text-text-dark tracking-wider mb-3">Cerchi una console retro?</h3>
+              <p className="text-text-medium leading-relaxed mb-6">
+                Console, controller, giochi e accessori testati e funzionanti. Li mettiamo in vendita su
+                Vinted ed eBay: lì trovi sempre i pezzi disponibili e puoi acquistare in sicurezza.
+              </p>
+              <a href="#dove-trovarci" className="inline-flex items-center gap-2 font-heading text-sm tracking-wider text-neon-blue hover:opacity-80">
+                DOVE TROVARCI <ArrowIcon />
+              </a>
+            </div>
+            <div className="bg-retro-card rounded-2xl border border-retro-border p-8 neon-box">
+              <p className="font-heading text-xs tracking-widest text-neon-purple mb-2">COMPRIAMO</p>
+              <h3 className="font-heading text-xl md:text-2xl text-text-dark tracking-wider mb-3">Hai una console in un cassetto?</h3>
+              <p className="text-text-medium leading-relaxed mb-6">
+                Compriamo console, giochi, controller e accessori retro. Scrivici su Instagram a{" "}
+                <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
+                  {LINKS.instagramHandle}
+                </a>{" "}
+                con qualche foto e ti facciamo un&apos;offerta.
+              </p>
+              <a href="#vendi-a-noi" className="inline-flex items-center gap-2 font-heading text-sm tracking-wider text-neon-purple hover:opacity-80">
+                COME VENDERCI UN ARTICOLO <ArrowIcon />
+              </a>
+            </div>
+          </div>
+
+          <h3 className="font-heading text-sm text-center text-text-medium tracking-widest mb-5">TRATTIAMO</h3>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-md sm:max-w-none mx-auto">
-            {categories.map((cat) => (
-              <Link
-                key={cat.marchio}
-                href={`/catalogo?marchio=${encodeURIComponent(cat.marchio)}`}
+            {categories.map((name) => (
+              <div
+                key={name}
                 className="retro-card group relative block bg-retro-card rounded-xl overflow-hidden border border-retro-border aspect-[5/4] sm:aspect-square"
               >
                 <div className="absolute inset-0 p-4 sm:p-5 text-neon-blue/30 group-hover:text-neon-blue/50 transition-colors duration-300">
-                  <CategoryIcon name={cat.name} />
+                  <CategoryIcon name={name} />
                 </div>
                 <div className="absolute inset-0 flex items-end justify-center pb-2 sm:pb-3">
-                  <h3 className="font-heading text-[10px] md:text-xs text-text-medium text-center bg-retro-dark/80 backdrop-blur-sm rounded-lg py-1 px-2 group-hover:text-neon-blue transition-colors duration-300 tracking-wider">
-                    {cat.name}
-                  </h3>
+                  <p className="font-heading text-[10px] md:text-xs text-text-medium text-center bg-retro-dark/80 backdrop-blur-sm rounded-lg py-1 px-2 group-hover:text-neon-blue transition-colors duration-300 tracking-wider">
+                    {name}
+                  </p>
                 </div>
-              </Link>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Latest Products */}
-      <section className="py-16 px-4 bg-retro-darker">
+      {/* Dove trovarci */}
+      <section id="dove-trovarci" className="py-16 px-4 bg-retro-darker scroll-mt-20">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading text-2xl md:text-3xl text-center mb-10 tracking-wider">
-            <span className="text-neon-purple">ULTIMI ARRIVI</span>
+          <h2 className="font-heading text-2xl md:text-3xl text-center mb-4 tracking-wider">
+            <span className="text-neon-blue">DOVE</span>{" "}
+            <span className="text-neon-purple">TROVARCI</span>
           </h2>
-          {products.length > 0 ? (
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              {products.map((product) => (
-                <ProductCard key={product.id} product={product} />
-              ))}
-            </div>
-          ) : (
-            <p className="text-center text-text-medium">
-              Nessun prodotto disponibile.
-            </p>
-          )}
-          <div className="text-center mt-10">
-            <Link
-              href="/catalogo"
-              className="inline-block rounded-lg bg-gradient-to-r from-neon-purple to-neon-pink text-white px-5 py-2 text-sm sm:px-8 sm:py-3 sm:text-base font-heading tracking-wider hover:opacity-90 transition-opacity"
-            >
-              VEDI TUTTI
-            </Link>
-          </div>
+          <p className="text-text-medium text-center max-w-2xl mx-auto mb-10 text-lg">
+            Non vendiamo direttamente da questo sito: tutti i nostri articoli sono in vendita sulle piattaforme qui sotto.
+          </p>
+          <PlatformLinks />
         </div>
       </section>
 
-    </main>
+      {/* Vendi a noi */}
+      <section id="vendi-a-noi" className="py-16 px-4 scroll-mt-20">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="font-heading text-2xl md:text-3xl text-center mb-4 tracking-wider">
+            <span className="text-neon-blue">VUOI</span>{" "}
+            <span className="text-neon-purple">VENDERCI QUALCOSA?</span>
+          </h2>
+          <p className="text-text-medium text-center max-w-2xl mx-auto mb-10 text-lg">
+            Compriamo console, giochi, controller e accessori retro. Il modo più veloce per proporceli è un messaggio su Instagram.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
+            {sellSteps.map((step) => (
+              <div key={step.n} className="bg-retro-card rounded-2xl border border-retro-border p-6">
+                <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-br from-neon-blue to-neon-purple font-heading text-white mb-4">
+                  {step.n}
+                </span>
+                <h3 className="font-heading text-lg text-text-dark tracking-wider mb-2">{step.title}</h3>
+                <p className="text-text-medium leading-relaxed">{step.text}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="text-center">
+            <SellToUsButton label="VENDI A NOI: SCRIVICI SU INSTAGRAM" />
+            <p className="text-text-medium text-sm mt-3">
+              Copiamo per te un messaggio già pronto da incollare nel DM.
+            </p>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

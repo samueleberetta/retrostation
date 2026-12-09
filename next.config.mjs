@@ -1,36 +1,17 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "picsum.photos",
-      },
-      {
-        protocol: "https",
-        hostname: "fastly.picsum.photos",
-      },
-      {
-        protocol: "https",
-        hostname: "images.unsplash.com",
-      },
-      {
-        protocol: "https",
-        hostname: "loremflickr.com",
-      },
-      {
-        protocol: "https",
-        hostname: "mnldlktwersyibflbnlj.supabase.co",
-      },
-      {
-        protocol: "https",
-        hostname: "qxigdkunffvdbrsyyzej.supabase.co",
-      },
-      {
-        protocol: "https",
-        hostname: "ilhegurlautjimzxesqp.supabase.co",
-      },
-    ],
+  // Il sito non è più un e-commerce: le vecchie pagine rimandano alla home,
+  // così chi ha un vecchio link (o un risultato di Google) non trova un 404.
+  async redirects() {
+    return [
+      { source: "/catalogo", destination: "/#dove-trovarci", permanent: true },
+      { source: "/prodotto/:slug*", destination: "/#dove-trovarci", permanent: true },
+      { source: "/carrello", destination: "/#dove-trovarci", permanent: true },
+      { source: "/checkout", destination: "/#dove-trovarci", permanent: true },
+      { source: "/ordine-confermato", destination: "/", permanent: true },
+      { source: "/admin", destination: "/", permanent: true },
+      { source: "/admin/:path*", destination: "/", permanent: true },
+    ];
   },
 };
 

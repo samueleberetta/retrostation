@@ -1,6 +1,10 @@
+import Link from "next/link";
+
+export const metadata = { title: "Chi siamo — RetroStation 00's" };
+
 export default function ChiSiamoPage() {
   return (
-    <main>
+    <>
       <section className="relative py-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 to-retro-dark" />
         <div className="relative z-10">
@@ -9,18 +13,30 @@ export default function ChiSiamoPage() {
             <span className="text-neon-purple">SIAMO</span>
           </h1>
           <p className="text-text-medium text-lg max-w-xl mx-auto">
-            La passione per il retrogaming, dal 2000.
+            Compriamo e vendiamo console, giochi e accessori retro.
           </p>
         </div>
       </section>
 
       <section className="py-16 px-4">
-        <div className="max-w-3xl mx-auto space-y-6 text-text-medium leading-relaxed">
+        <div className="max-w-3xl mx-auto space-y-6 text-text-medium leading-relaxed text-lg">
           <p>
             <strong className="text-neon-blue">RetroStation</strong> nasce dalla
             nostalgia per le console che ci hanno fatto crescere. PS1, PS2,
-            Nintendo 64, Game Boy, Wii — ogni pezzo che vendiamo e un pezzo di
-            storia dei videogiochi, testato e pronto per essere rivissuto.
+            Nintendo 64, Game Boy, Wii: ogni pezzo che passa da noi è un pezzo di
+            storia dei videogiochi.
+          </p>
+          <p>
+            <strong className="text-text-dark">Compriamo</strong> console, giochi,
+            controller e accessori da chi non li usa più, e{" "}
+            <strong className="text-text-dark">li rivendiamo</strong> a chi vuole
+            tornare a giocarci. I nostri articoli in vendita li trovi su Vinted ed
+            eBay; per venderci qualcosa basta scriverci su Instagram.
+          </p>
+          <p>
+            Ogni console passa attraverso i nostri test: pulizia, verifica
+            hardware, sostituzione dei componenti usurati. Vendiamo solo roba che
+            funziona. Se non funziona, la ripariamo o non la vendiamo.
           </p>
           <p>
             Non siamo solo un negozio. Organizziamo serate retrogaming nei bar
@@ -28,13 +44,23 @@ export default function ChiSiamoPage() {
             GoldenEye davanti a una birra. Crediamo che il gaming migliore sia
             quello condiviso, faccia a faccia, con un controller in mano.
           </p>
-          <p>
-            Ogni console passa attraverso i nostri test: pulizia, verifica
-            hardware, sostituzione componenti usurati. Vendiamo solo roba che
-            funziona. Se non funziona, la ripariamo o non la vendiamo.
-          </p>
+
+          <div className="flex flex-col sm:flex-row gap-3 pt-4">
+            <Link
+              href="/#dove-trovarci"
+              className="inline-flex justify-center rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white px-6 py-3 font-heading text-sm tracking-wider hover:opacity-90 transition-opacity"
+            >
+              DOVE TROVARCI
+            </Link>
+            <Link
+              href="/#vendi-a-noi"
+              className="inline-flex justify-center rounded-lg border border-neon-purple/60 text-neon-purple px-6 py-3 font-heading text-sm tracking-wider hover:bg-neon-purple/10 transition-colors"
+            >
+              VENDI A NOI
+            </Link>
+          </div>
         </div>
       </section>
-    </main>
+    </>
   );
 }

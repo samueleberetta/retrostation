@@ -1,27 +1,13 @@
-"use client";
+import PlatformLinks from "@/components/PlatformLinks";
+import SellToUsButton from "@/components/SellToUsButton";
+import { InstagramIcon, MailIcon } from "@/components/icons";
+import { LINKS } from "@/lib/links";
 
-import { useState, FormEvent } from "react";
-import toast from "react-hot-toast";
+export const metadata = { title: "Contatti — RetroStation 00's" };
 
 export default function ContattiPage() {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [message, setMessage] = useState("");
-
-  const handleSubmit = (e: FormEvent) => {
-    e.preventDefault();
-    if (!name || !email || !message) {
-      toast.error("Compila tutti i campi.");
-      return;
-    }
-    toast.success("Messaggio inviato! Ti rispondiamo presto.");
-    setName("");
-    setEmail("");
-    setMessage("");
-  };
-
   return (
-    <main>
+    <>
       <section className="relative py-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-neon-purple/10 to-retro-dark" />
         <div className="relative z-10">
@@ -29,89 +15,72 @@ export default function ContattiPage() {
             <span className="text-neon-blue">CONTATTI</span>
           </h1>
           <p className="text-text-medium text-lg max-w-xl mx-auto">
-            Scrivici per info su prodotti o collaborazioni.
+            Vuoi venderci un articolo o hai una domanda? Il modo più veloce è scriverci su Instagram.
           </p>
         </div>
       </section>
 
-      <section className="py-16 px-4">
-        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
-          <div>
-            <h2 className="font-heading text-2xl text-neon-blue tracking-wider mb-6">
-              RECAPITI
-            </h2>
-            <div className="space-y-4 text-text-medium">
-              <div>
-                <h3 className="font-semibold text-text-dark">Email</h3>
-                <a href="mailto:retrostation@gmail.com" className="hover:text-neon-blue transition-colors">
-                  retrostation@gmail.com
-                </a>
-              </div>
-              <div>
-                <h3 className="font-semibold text-text-dark">Zona</h3>
-                <p>Inverigo (CO)</p>
-              </div>
-              <div>
-                <h3 className="font-semibold text-text-dark">P.IVA</h3>
-                <p>04273720138</p>
-              </div>
-            </div>
+      <section className="py-12 px-4">
+        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="bg-retro-card rounded-2xl border border-retro-border p-8 neon-box flex flex-col">
+            <span className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600 text-white mb-4">
+              <InstagramIcon className="w-6 h-6" />
+            </span>
+            <h2 className="font-heading text-xl text-text-dark tracking-wider mb-2">VUOI VENDERCI QUALCOSA?</h2>
+            <p className="text-text-medium leading-relaxed mb-6 flex-1">
+              Mandaci un DM su Instagram a{" "}
+              <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">
+                {LINKS.instagramHandle}
+              </a>{" "}
+              con foto, modello e condizioni dell&apos;articolo: ti rispondiamo con un&apos;offerta.
+            </p>
+            <SellToUsButton />
           </div>
 
-          <div>
-            <h2 className="font-heading text-2xl text-neon-purple tracking-wider mb-6">
-              SCRIVICI
-            </h2>
-            <form onSubmit={handleSubmit} className="space-y-4">
+          <div className="bg-retro-card rounded-2xl border border-retro-border p-8 flex flex-col">
+            <span className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-neon-blue to-neon-purple text-white mb-4">
+              <MailIcon className="w-6 h-6" />
+            </span>
+            <h2 className="font-heading text-xl text-text-dark tracking-wider mb-4">RECAPITI</h2>
+            <dl className="space-y-4 text-text-medium">
               <div>
-                <label htmlFor="name" className="block text-sm font-medium text-text-dark mb-1">
-                  Nome
-                </label>
-                <input
-                  id="name"
-                  type="text"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                  className="w-full bg-retro-card border border-retro-border rounded-lg px-4 py-2 text-text-dark focus:outline-none focus:ring-2 focus:ring-neon-blue/50 focus:border-neon-blue"
-                  placeholder="Il tuo nome"
-                />
+                <dt className="font-semibold text-text-dark">Instagram</dt>
+                <dd>
+                  <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-neon-blue transition-colors">
+                    {LINKS.instagramHandle}
+                  </a>
+                </dd>
               </div>
               <div>
-                <label htmlFor="email" className="block text-sm font-medium text-text-dark mb-1">
-                  Email
-                </label>
-                <input
-                  id="email"
-                  type="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  className="w-full bg-retro-card border border-retro-border rounded-lg px-4 py-2 text-text-dark focus:outline-none focus:ring-2 focus:ring-neon-blue/50 focus:border-neon-blue"
-                  placeholder="La tua email"
-                />
+                <dt className="font-semibold text-text-dark">Email</dt>
+                <dd>
+                  <a href={`mailto:${LINKS.email}`} className="hover:text-neon-blue transition-colors">
+                    {LINKS.email}
+                  </a>
+                </dd>
               </div>
               <div>
-                <label htmlFor="message" className="block text-sm font-medium text-text-dark mb-1">
-                  Messaggio
-                </label>
-                <textarea
-                  id="message"
-                  rows={5}
-                  value={message}
-                  onChange={(e) => setMessage(e.target.value)}
-                  className="w-full bg-retro-card border border-retro-border rounded-lg px-4 py-2 text-text-dark focus:outline-none focus:ring-2 focus:ring-neon-blue/50 focus:border-neon-blue resize-none"
-                  placeholder="Il tuo messaggio"
-                />
+                <dt className="font-semibold text-text-dark">Zona</dt>
+                <dd>Inverigo (CO)</dd>
               </div>
-              <button
-                type="submit"
-                className="w-full rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple text-white py-2 text-sm font-heading tracking-wider hover:opacity-90 transition-opacity"
-              >
-                INVIA
-              </button>
-            </form>
+              <div>
+                <dt className="font-semibold text-text-dark">P.IVA</dt>
+                <dd>04273720138</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </section>
-    </main>
+
+      <section className="py-12 px-4 bg-retro-darker">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="font-heading text-2xl md:text-3xl text-center mb-8 tracking-wider">
+            <span className="text-neon-blue">DOVE</span>{" "}
+            <span className="text-neon-purple">TROVARCI</span>
+          </h2>
+          <PlatformLinks />
+        </div>
+      </section>
+    </>
   );
 }

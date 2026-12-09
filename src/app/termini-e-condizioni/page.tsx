@@ -1,65 +1,50 @@
+import { LINKS } from "@/lib/links";
+
+export const metadata = { title: "Termini e Condizioni — RetroStation 00's" };
+
 export default function TerminiCondizioniPage() {
   return (
     <section className="max-w-4xl mx-auto px-4 py-16">
       <h1 className="font-heading text-3xl text-neon-blue mb-8 tracking-wider">TERMINI E CONDIZIONI</h1>
-      <p className="text-sm text-text-medium mb-8">Ultimo aggiornamento: Maggio 2026</p>
+      <p className="text-sm text-text-medium mb-8">Ultimo aggiornamento: Dicembre 2026</p>
 
       <div className="prose prose-sm max-w-none text-text-dark space-y-6">
         <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">1. Informazioni Generali</h2>
         <p className="text-text-medium leading-relaxed">
-          Il sito <strong className="text-neon-blue">retrostation.it</strong> e gestito da <strong className="text-neon-blue">RetroStation</strong>,
-          Inverigo (CO). Email: <a href="mailto:retrostation@gmail.com" className="text-neon-blue">retrostation@gmail.com</a>.
+          Il sito <strong className="text-neon-blue">retrostation00s.it</strong> è gestito da <strong className="text-neon-blue">RetroStation</strong>,
+          Inverigo (CO), P.IVA 04273720138. Email: <a href={`mailto:${LINKS.email}`} className="text-neon-blue">{LINKS.email}</a>.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">2. Prodotti</h2>
+        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">2. Natura del Sito</h2>
         <p className="text-text-medium leading-relaxed">
-          Vendiamo console, controller e giochi retro usati e ricondizionati. Ogni prodotto e testato prima della vendita.
-          Trattandosi di prodotti usati, possono presentare segni di usura cosmetica che non ne compromettono il funzionamento.
-          I prezzi sono comprensivi di IVA.
+          Questo è un sito vetrina: presenta la nostra attività di compravendita di console, giochi e accessori retro
+          e i canali dove trovarci. Sul sito non è possibile acquistare né effettuare pagamenti.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">3. Procedura d&apos;Ordine</h2>
+        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">3. Acquisti dei Nostri Articoli</h2>
         <p className="text-text-medium leading-relaxed">
-          L&apos;ordine si effettua tramite checkout online. L&apos;invio dell&apos;ordine e una proposta d&apos;acquisto.
-          Il contratto si conclude alla conferma da parte di RetroStation.
+          I nostri articoli sono in vendita su piattaforme di terzi, in particolare{" "}
+          <a href={LINKS.vinted} target="_blank" rel="noopener noreferrer" className="text-neon-blue">Vinted</a> ed{" "}
+          <a href={LINKS.ebay} target="_blank" rel="noopener noreferrer" className="text-neon-blue">eBay</a>.
+          Ogni acquisto, pagamento, spedizione, reso e garanzia è regolato dalle condizioni della piattaforma usata
+          e dalla normativa applicabile.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">4. Prezzi e Pagamento</h2>
+        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">4. Vendita dei Tuoi Articoli a RetroStation</h2>
         <p className="text-text-medium leading-relaxed">
-          Prezzi in Euro, IVA inclusa. Spedizione gratuita in tutta Italia.
-          Ci riserviamo di modificare i prezzi; il prezzo applicato e quello al momento dell&apos;ordine.
+          Se vuoi venderci un articolo puoi contattarci su Instagram ({LINKS.instagramHandle}) o via email.
+          Le nostre valutazioni non sono vincolanti finché non ci accordiamo sui dettagli della compravendita.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">5. Spedizione e Consegna</h2>
+        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">5. Link Esterni</h2>
         <p className="text-text-medium leading-relaxed">
-          Spediamo gratuitamente in tutta Italia. Tempi di consegna stimati, non vincolanti.
+          Il sito contiene link a siti di terzi (Vinted, eBay, Instagram). Non siamo responsabili dei loro contenuti
+          e delle loro condizioni d&apos;uso.
         </p>
 
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">6. Diritto di Recesso</h2>
-        <p className="text-text-medium leading-relaxed">
-          Hai <strong>14 giorni</strong> dal ricevimento per recedere senza motivazione (Art. 52-59 Codice del Consumo).
-        </p>
-        <ul className="list-disc pl-6 text-text-medium space-y-1">
-          <li>Comunica il recesso a <a href="mailto:retrostation@gmail.com" className="text-neon-blue">retrostation@gmail.com</a> entro 14 giorni.</li>
-          <li>Restituisci il prodotto integro entro 14 giorni.</li>
-          <li>Spese di restituzione a carico tuo.</li>
-          <li>Rimborso entro 14 giorni dal ricevimento del reso.</li>
-        </ul>
-
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">7. Garanzia</h2>
-        <p className="text-text-medium leading-relaxed">
-          Garanzia legale di conformita (Art. 128-135 Codice del Consumo). Difetti di conformita denunciabili entro 2 mesi
-          dalla scoperta, entro 2 anni dalla consegna.
-        </p>
-
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">8. Legge Applicabile</h2>
+        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">6. Legge Applicabile</h2>
         <p className="text-text-medium leading-relaxed">
           Legge italiana. Foro del consumatore se residente in Italia.
-        </p>
-
-        <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">9. ODR</h2>
-        <p className="text-text-medium leading-relaxed">
-          Piattaforma ODR: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" className="text-neon-blue">https://ec.europa.eu/consumers/odr</a>.
         </p>
       </div>
     </section>

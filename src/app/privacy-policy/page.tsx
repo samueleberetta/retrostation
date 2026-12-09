@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
   return (
     <section className="max-w-4xl mx-auto px-4 py-16">
       <h1 className="font-heading text-3xl text-neon-blue mb-8 tracking-wider">PRIVACY POLICY</h1>
-      <p className="text-sm text-text-medium mb-8">Ultimo aggiornamento: Maggio 2026</p>
+      <p className="text-sm text-text-medium mb-8">Ultimo aggiornamento: Dicembre 2026</p>
 
       <div className="prose prose-sm max-w-none text-text-dark space-y-6">
         <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">1. Titolare del Trattamento</h2>
@@ -16,19 +16,22 @@ export default function PrivacyPolicyPage() {
 
         <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">2. Dati Personali Raccolti</h2>
         <p className="text-text-medium leading-relaxed">
-          Raccogliamo i seguenti dati personali quando effettui un ordine o interagisci con il nostro sito:
+          Questo sito è una vetrina informativa: non vende online e non ha moduli di registrazione o d&apos;ordine.
+          Trattiamo soltanto:
         </p>
         <ul className="list-disc pl-6 text-text-medium space-y-1">
-          <li>Nome e cognome</li>
-          <li>Indirizzo email</li>
-          <li>Indirizzo di spedizione (via, citta, CAP)</li>
           <li>Dati di navigazione (cookie tecnici, indirizzo IP)</li>
+          <li>I dati che ci invii tu quando ci contatti via email o Instagram (nome, recapiti, contenuto del messaggio e foto)</li>
         </ul>
+        <p className="text-text-medium leading-relaxed">
+          Gli acquisti dei nostri articoli avvengono su piattaforme di terzi (Vinted, eBay), che trattano i tuoi dati
+          secondo le proprie informative privacy.
+        </p>
 
         <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">3. Finalita del Trattamento</h2>
         <p className="text-text-medium leading-relaxed">I tuoi dati personali sono trattati per:</p>
         <ul className="list-disc pl-6 text-text-medium space-y-1">
-          <li><strong>Esecuzione del contratto:</strong> gestione ordini, spedizione, comunicazioni.</li>
+          <li><strong>Rispondere alle tue richieste:</strong> informazioni, proposte di vendita dei tuoi articoli, trattative.</li>
           <li><strong>Obblighi di legge:</strong> adempimenti fiscali e contabili.</li>
           <li><strong>Legittimo interesse:</strong> sicurezza del sito, miglioramento servizi.</li>
           <li><strong>Consenso:</strong> comunicazioni promozionali (solo con tuo consenso).</li>
@@ -43,7 +46,7 @@ export default function PrivacyPolicyPage() {
 
         <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">5. Conservazione dei Dati</h2>
         <ul className="list-disc pl-6 text-text-medium space-y-1">
-          <li>Dati ordini: 10 anni (obblighi fiscali)</li>
+          <li>Messaggi e richieste: per il tempo necessario a gestirle; eventuali documenti fiscali 10 anni</li>
           <li>Dati navigazione: 12 mesi</li>
           <li>Dati marketing: fino a revoca consenso</li>
         </ul>
@@ -51,7 +54,7 @@ export default function PrivacyPolicyPage() {
         <h2 className="font-heading text-xl mt-8 mb-3 text-neon-purple tracking-wider">6. Condivisione dei Dati</h2>
         <p className="text-text-medium leading-relaxed">I tuoi dati possono essere condivisi con:</p>
         <ul className="list-disc pl-6 text-text-medium space-y-1">
-          <li>Corrieri e servizi di spedizione</li>
+          <li>Piattaforme su cui operiamo (Instagram, Vinted, eBay), nei limiti dei loro servizi</li>
           <li>Fornitori di servizi tecnologici (hosting, database)</li>
           <li>Autorita competenti (quando richiesto dalla legge)</li>
         </ul>

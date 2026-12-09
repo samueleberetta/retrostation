@@ -1,5 +1,5 @@
 {
-  "name": "officina-del-regalo",
+  "name": "retrostation",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,15 +9,12 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@paypal/react-paypal-js": "^9.2.0",
-    "@supabase/supabase-js": "^2.101.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.39.0",
     "next": "14.2.35",
     "react": "^18",
     "react-dom": "^18",
     "react-hot-toast": "^2.6.0",
-    "resend": "^6.12.3",
     "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {

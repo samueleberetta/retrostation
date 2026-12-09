@@ -1,4 +1,8 @@
 import Link from "next/link";
+import { LINKS } from "@/lib/links";
+import { BagIcon, InstagramIcon, MailIcon, TagIcon } from "./icons";
+
+const linkClass = "text-text-medium hover:text-neon-blue transition-colors";
 
 export default function Footer() {
   return (
@@ -11,32 +15,42 @@ export default function Footer() {
               <span className="text-neon-purple">STATION</span>
             </h3>
             <p className="text-text-medium text-sm leading-relaxed">
-              Rivivi la tua infanzia, ovunque. Console, controller e giochi retro per veri nostalgici.
+              Compriamo e vendiamo console, giochi e accessori retro. Rivivi la tua infanzia, ovunque.
             </p>
           </div>
 
           <div>
-            <h4 className="font-heading text-sm uppercase tracking-wider text-neon-blue mb-4">Link rapidi</h4>
+            <h4 className="font-heading text-sm uppercase tracking-wider text-neon-blue mb-4">Il sito</h4>
+            <ul className="space-y-2 text-sm">
+              <li><Link href="/chi-siamo" className={linkClass}>Chi siamo</Link></li>
+              <li><Link href="/#dove-trovarci" className={linkClass}>Dove trovarci</Link></li>
+              <li><Link href="/#vendi-a-noi" className={linkClass}>Vendi a noi</Link></li>
+              <li><Link href="/contatti" className={linkClass}>Contatti</Link></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-heading text-sm uppercase tracking-wider text-neon-blue mb-4">Trovaci su</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/catalogo" className="text-text-medium hover:text-neon-blue transition-colors">
-                  Catalogo
-                </Link>
+                <a href={LINKS.vinted} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${linkClass}`}>
+                  <TagIcon className="w-4 h-4" /> Vinted
+                </a>
               </li>
               <li>
-                <Link href="/chi-siamo" className="text-text-medium hover:text-neon-blue transition-colors">
-                  Chi siamo
-                </Link>
+                <a href={LINKS.ebay} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${linkClass}`}>
+                  <BagIcon className="w-4 h-4" /> eBay
+                </a>
               </li>
               <li>
-                <Link href="/contatti" className="text-text-medium hover:text-neon-blue transition-colors">
-                  Contatti
-                </Link>
+                <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${linkClass}`}>
+                  <InstagramIcon className="w-4 h-4" /> {LINKS.instagramHandle}
+                </a>
               </li>
               <li>
-                <Link href="/carrello" className="text-text-medium hover:text-neon-blue transition-colors">
-                  Carrello
-                </Link>
+                <a href={`mailto:${LINKS.email}`} className={`inline-flex items-center gap-2 ${linkClass}`}>
+                  <MailIcon className="w-4 h-4" /> {LINKS.email}
+                </a>
               </li>
             </ul>
           </div>
@@ -44,52 +58,9 @@ export default function Footer() {
           <div>
             <h4 className="font-heading text-sm uppercase tracking-wider text-neon-blue mb-4">Legale</h4>
             <ul className="space-y-2 text-sm">
-              <li>
-                <Link href="/privacy-policy" className="text-text-medium hover:text-neon-blue transition-colors">
-                  Privacy Policy
-                </Link>
-              </li>
-              <li>
-                <Link href="/termini-e-condizioni" className="text-text-medium hover:text-neon-blue transition-colors">
-                  Termini e Condizioni
-                </Link>
-              </li>
-              <li>
-                <Link href="/cookie-policy" className="text-text-medium hover:text-neon-blue transition-colors">
-                  Cookie Policy
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-heading text-sm uppercase tracking-wider text-neon-blue mb-4">Contatti</h4>
-            <ul className="space-y-2 text-sm text-text-medium">
-              <li>
-                <a
-                  href="https://www.instagram.com/retrostation00s/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 hover:text-neon-purple transition-colors"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="w-4 h-4"
-                    aria-hidden="true"
-                  >
-                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                  </svg>
-                  @retrostation00s
-                </a>
-              </li>
+              <li><Link href="/privacy-policy" className={linkClass}>Privacy Policy</Link></li>
+              <li><Link href="/termini-e-condizioni" className={linkClass}>Termini e Condizioni</Link></li>
+              <li><Link href="/cookie-policy" className={linkClass}>Cookie Policy</Link></li>
             </ul>
           </div>
         </div>
