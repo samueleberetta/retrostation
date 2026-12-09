@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function CookiePolicyPage() {
   return (
     <section className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="font-heading font-semibold text-3xl text-neon-blue mb-8 tracking-wider">COOKIE POLICY</h1>
+      <h1 className="font-logo text-3xl text-neon-blue mb-8 tracking-wider">COOKIE POLICY</h1>
       <p className="text-sm text-text-medium mb-8">Ultimo aggiornamento: Dicembre 2026</p>
 
       <div className="prose prose-sm max-w-none text-text-dark space-y-6">

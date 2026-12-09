@@ -100,7 +100,7 @@ export default function HomePage() {
           <p className="font-logo text-lg md:text-xl text-neon-blue/60 tracking-widest mb-4">
             00&apos;s
           </p>
-          <p className="font-heading font-semibold text-xl md:text-3xl tracking-wider mb-6">
+          <p className="font-logo text-xl md:text-3xl tracking-wider mb-6">
             <span className="text-text-medium">RetroStation è </span>
             <Typewriter
               text={["nostalgia", "gaming", "passione"]}
@@ -112,11 +112,8 @@ export default function HomePage() {
               cursorChar="_"
             />
           </p>
-          <p className="text-text-dark text-lg md:text-2xl mb-3 max-w-2xl mx-auto text-balance leading-relaxed font-semibold">
+          <p className="text-text-dark text-lg md:text-2xl mb-8 max-w-2xl mx-auto text-balance leading-relaxed font-semibold">
             Compriamo e vendiamo console, giochi e accessori retro.
-          </p>
-          <p className="text-text-medium text-base md:text-lg mb-8 max-w-2xl mx-auto text-balance leading-relaxed">
-            I nostri articoli li trovi su Vinted ed eBay. Vuoi vendere qualcosa? Scrivici su Instagram.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
             <a
@@ -139,7 +136,7 @@ export default function HomePage() {
       {/* Cosa facciamo */}
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading font-semibold text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider">
             <span className="text-neon-blue">COSA</span>{" "}
             <span className="text-neon-purple">FACCIAMO</span>
           </h2>
@@ -199,7 +196,7 @@ export default function HomePage() {
       {/* Dove trovarci */}
       <section id="dove-trovarci" className="py-16 px-4 bg-retro-darker scroll-mt-20">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading font-semibold text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider">
             <span className="text-neon-blue">DOVE</span>{" "}
             <span className="text-neon-purple">TROVARCI</span>
           </h2>
@@ -213,7 +210,7 @@ export default function HomePage() {
       {/* Vendi a noi */}
       <section id="vendi-a-noi" className="py-16 px-4 scroll-mt-20">
         <div className="max-w-5xl mx-auto">
-          <h2 className="font-heading font-semibold text-2xl md:text-3xl text-center mb-4 tracking-wider">
+          <h2 className="font-logo text-2xl md:text-3xl text-center mb-4 tracking-wider">
             <span className="text-neon-blue">VUOI</span>{" "}
             <span className="text-neon-purple">VENDERCI QUALCOSA?</span>
           </h2>
