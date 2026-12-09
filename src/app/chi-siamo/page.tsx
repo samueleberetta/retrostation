@@ -23,7 +23,7 @@ export default function ChiSiamoPage() {
           <p>
             <strong className="text-neon-blue">RetroStation</strong> nasce dalla
             nostalgia per le console che ci hanno fatto crescere. PS1, PS2,
-            Nintendo 64, Game Boy, Wii: ogni pezzo che passa da noi è un pezzo di
+            Nintendo DS, Wii, Xbox 360: ogni pezzo che passa da noi è un pezzo di
             storia dei videogiochi.
           </p>
           <p>
@@ -38,9 +38,9 @@ export default function ChiSiamoPage() {
             come quelli per PS4, PS5, Switch e Xbox.
           </p>
           <p>
-            Ogni console passa attraverso i nostri test: pulizia, verifica
-            hardware, sostituzione dei componenti usurati. Vendiamo solo roba che
-            funziona. Se non funziona, la ripariamo o non la vendiamo.
+            Vendiamo sia articoli funzionanti, controllati prima della vendita con
+            pulizia e verifica dell&apos;hardware, sia giochi e accessori per
+            ricambi, per chi ripara o cerca un pezzo specifico.
           </p>
           <p>
             Non siamo solo un negozio. Organizziamo serate retrogaming nei bar
