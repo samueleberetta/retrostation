@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import CookieBanner from "@/components/CookieBanner";
 import InstagramFab from "@/components/InstagramFab";
 import { Toaster } from "react-hot-toast";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "RetroStation 00's — Ritiro e vendita videogiochi e console usati",
@@ -51,6 +52,7 @@ export default function RootLayout({
         <Footer />
         <CookieBanner />
         <InstagramFab />
+        <Analytics />
       </body>
     </html>
   );

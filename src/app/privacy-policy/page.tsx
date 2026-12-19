@@ -21,6 +21,7 @@ export default function PrivacyPolicyPage() {
         </p>
         <ul className="list-disc pl-6 text-text-medium space-y-1">
           <li>Dati di navigazione (cookie tecnici, indirizzo IP)</li>
+          <li>Statistiche di visita anonime e aggregate (pagine viste, paese, tipo di dispositivo, sito di provenienza), raccolte con Vercel Web Analytics senza cookie e senza identificare il singolo visitatore</li>
           <li>I dati che ci invii tu quando ci contatti via email o Instagram (nome, recapiti, contenuto del messaggio e foto)</li>
         </ul>
         <p className="text-text-medium leading-relaxed">
@@ -55,7 +56,7 @@ export default function PrivacyPolicyPage() {
         <p className="text-text-medium leading-relaxed">I tuoi dati possono essere condivisi con:</p>
         <ul className="list-disc pl-6 text-text-medium space-y-1">
           <li>Piattaforme su cui operiamo (Instagram, Vinted, eBay), nei limiti dei loro servizi</li>
-          <li>Fornitori di servizi tecnologici (hosting, database)</li>
+          <li>Fornitori di servizi tecnologici (hosting e statistiche di visita: Vercel Inc.)</li>
           <li>Autorita competenti (quando richiesto dalla legge)</li>
         </ul>
         <p className="text-text-medium leading-relaxed">Non vendiamo ne cediamo i tuoi dati a terzi.</p>
